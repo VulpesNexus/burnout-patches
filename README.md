@@ -1,0 +1,51 @@
+# Burnout Patches
+
+Quality-of-life patches for the Burnout games. Every toggle is off by default; you enable the ones you want.
+
+## Folders
+
+- `PS2/Burnout 1/pnach/` and `PS2/Burnout 2/pnach/`: PCSX2 patch files, one per build. These are the toggles.
+- `PS2/Burnout 2/textures/`: PCSX2 texture replacements for the km/h speedometer dials. A toggle that needs them says so in its description.
+- `GameCube/Burnout 2/ini/`: Dolphin game settings files with the Burnout 2 toggles, as Dolphin patches.
+
+## Builds
+
+### PS2: Burnout
+
+| Build | File |
+|---|---|
+| NTSC-U | `SLUS-20307_4783F7ED.pnach` |
+| PAL | `SLES-50445_4D2E6ACB.pnach` |
+| January 3 2002 build, NTSC-J | `SLPM-65088_3D8ECC0F.pnach` |
+| NTSC-U demo | `SLUS-28006_C54A4A54.pnach` |
+| PAL demo | `SLED-50617_6B8867C5.pnach` |
+
+### PS2: Burnout 2: Point of Impact
+
+| Build | File |
+|---|---|
+| NTSC-U | `SLUS-20497_6A93691C.pnach` |
+| Korea | `SLKA-25039_64997507.pnach` |
+| PAL | `SLES-51044_0EBCE662.pnach` |
+| PAL reissue | `SLES-52968_4F24E09B.pnach` |
+| NTSC-J | `SLPS-25351_B74A6540.pnach` |
+| August 31 2002 prototype, NTSC-U | `SLUS-20497_6A936D1C.pnach` |
+| August 31 2002 prototype, PAL | `SLES-51044_06FCFC30.pnach` |
+| August 5 2002 prototype | `SLUS-20497_01295E7F.pnach` |
+| July 29 2002 prototype | `SLUS-20497_26501557.pnach` |
+| July 27 2002 pre-Beta prototype | `SLUS-20497_3E9A3EF7.pnach` |
+| PAL demo | `SLED-51211_30930812.pnach` |
+
+### GameCube: Burnout 2: Point of Impact
+
+| Build | File |
+|---|---|
+| NTSC-U | `GB4E51.ini` |
+| PAL | `GB4P51.ini` |
+
+## More
+
+- [docs/INSTALL.md](docs/INSTALL.md): installing the files in PCSX2 and Dolphin, and the km/h speedometer dials.
+- [docs/TOGGLES.md](docs/TOGGLES.md): what the toggles do, and which builds have which.
+
+Every address in the toggles was located in each build's executable and checked against the original instruction it replaces.
