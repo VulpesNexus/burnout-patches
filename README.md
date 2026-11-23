@@ -6,7 +6,7 @@ Quality-of-life patches for the Burnout games. Every toggle is off by default; y
 
 - `PS2/Burnout 1/pnach/` and `PS2/Burnout 2/pnach/`: PCSX2 patch files, one per build. These are the toggles.
 - `PS2/Burnout 2/textures/`: PCSX2 texture replacements for the km/h speedometer dials. A toggle that needs them says so in its description.
-- `GameCube/Burnout 2/ini/`: Dolphin game settings files with the Burnout 2 toggles, as Dolphin patches.
+- `GameCube/Burnout 1/ini/` and `GameCube/Burnout 2/ini/`: Dolphin game settings files with the toggles, as Dolphin patches.
 
 ## Builds
 
@@ -36,6 +36,13 @@ Quality-of-life patches for the Burnout games. Every toggle is off by default; y
 | July 27 2002 pre-Beta prototype | `SLUS-20497_3E9A3EF7.pnach` |
 | PAL demo | `SLED-51211_30930812.pnach` |
 
+### GameCube: Burnout
+
+| Build | File |
+|---|---|
+| NTSC-U | `GBOE51.ini` |
+| PAL | `GBOP51.ini` |
+
 ### GameCube: Burnout 2: Point of Impact
 
 | Build | File |
@@ -47,5 +54,6 @@ Quality-of-life patches for the Burnout games. Every toggle is off by default; y
 
 - [docs/INSTALL.md](docs/INSTALL.md): installing the files in PCSX2 and Dolphin, and the km/h speedometer dials.
 - [docs/TOGGLES.md](docs/TOGGLES.md): what the toggles do, and which builds have which.
+- [docs/EVIDENCE.md](docs/EVIDENCE.md): every toggle, and whether it has been seen working by hand, in scripted runs only, or not run on each build.
 
 Every address in the toggles was located in each build's executable and checked against the original instruction it replaces.

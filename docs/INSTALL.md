@@ -15,7 +15,7 @@ Use only the file whose CRC matches your game. The addresses are exact for that 
 
 ## Dolphin
 
-1. Copy `GB4E51.ini` (NTSC-U) or `GB4P51.ini` (PAL) into Dolphin's *User/GameSettings/* folder under that name. If a file of that name is already there, add the patch sections to it rather than replacing it, so your own settings and codes stay.
+1. Copy your game's file (Burnout: `GBOE51.ini` for NTSC-U or `GBOP51.ini` for PAL; Burnout 2: `GB4E51.ini` for NTSC-U or `GB4P51.ini` for PAL) into Dolphin's *User/GameSettings/* folder under that name. If a file of that name is already there, add the patch sections to it rather than replacing it, so your own settings and codes stay.
 2. In the game's *Properties > Patches*, tick the patches you want, before you boot the game. In a group marked *(enable one)*, tick at most one.
 3. Some patches put code where Dolphin's Gecko code handler lives; the header of the file says which. With those on, enable no Gecko codes for this game.
 

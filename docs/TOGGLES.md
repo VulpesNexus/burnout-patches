@@ -2,12 +2,15 @@
 
 Each toggle's description in the patch file says what it does; this page is the overview.
 
-## Burnout (PS2)
+## Burnout
 
-Every file has the same toggles:
+Every file, PS2 and GameCube, has:
 
-- Front end: play the attract demos to the end instead of cutting back to the title after a few seconds.
 - Starting position: start 1st, 2nd, or 3rd on the grid instead of last, in Single Race and Grand Prix with three opponents. The opponents move to other slots too. Change it with the game shut down, then boot.
+
+The PS2 files also have:
+
+- Front end: play the attract demos to the end instead of cutting back to the title after a few seconds. The GameCube version already plays them to the end.
 
 ## Burnout 2: Point of Impact
 
