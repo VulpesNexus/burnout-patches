@@ -381,7 +381,7 @@ patch=0,EE,0010451C,word,00000000
 
 [Text\Fix typos and capitalization]
 author=Vixen420
-description=Corrects typos and capitalization slips in the game's English text, following the owner's answers on the translation sheet (9 of its English rows; the other 24 are not in this prototype's text).
+description=Corrects typos and capitalization slips in the game's English text, as settled on the translation sheet (9 of its English rows; the other 24 are not in this prototype's text).
 patch=0,EE,002CA99C,word,66664F2D
 patch=0,EE,002CA9AC,word,77656956
 patch=0,EE,002CAE80,word,20656854

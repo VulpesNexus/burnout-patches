@@ -3,7 +3,7 @@ comment=Quality-of-life patches for Burnout 2. Every toggle is off by default; e
 
 [Text\Fix typos and capitalization]
 author=Vixen420
-description=Corrects typos and capitalization slips in the game's English text, following the owner's answers on the translation sheet (33 strings).
+description=Corrects typos and capitalization slips in the game's English text, as settled on the translation sheet (33 strings).
 patch=0,EE,002D788C,word,66664F2D
 patch=0,EE,002D789C,word,77656956
 patch=0,EE,002D7E30,word,20656854

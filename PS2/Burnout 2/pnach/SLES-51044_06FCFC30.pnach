@@ -20,7 +20,7 @@ patch=0,EE,002947C4,word,24040101
 
 [Text\Fix typos, capitalization, and untranslated text]
 author=Vixen420
-description=Corrects typos, capitalization slips, and English left untranslated in all five languages (English, French, German, Spanish, and Italian), following the owner's answers on the translation sheet (480 strings). The game shows the console's language.
+description=Corrects typos, capitalization slips, and English left untranslated in all five languages (English, French, German, Spanish, and Italian), as settled on the translation sheet (480 strings). The game shows the console's language.
 patch=0,EE,001094F0,word,74206E55
 patch=0,EE,001094F4,word,20787561
 patch=0,EE,001094F8,word,72206564
