@@ -146,7 +146,7 @@ Builds: NTSC-U (`GB4E51`) and PAL (`GB4P51`).
 | Visual > Remove motion blur |  | NTSC-U | PAL |  |
 | Gameplay > Disable the race timer |  | NTSC-U | PAL |  |
 | Gameplay > Hardcore: a wreck is final |  | NTSC-U | PAL | In English; the music pause, added on November 28, was run |
-| Collisions > Takedowns (wreck opponents by impact) | NTSC-U |  | PAL | Changed on November 28: a hit alone no longer wrecks (run) |
+| Collisions > Takedowns (wreck opponents by impact) | NTSC-U |  | PAL | Changed on November 28: a hit alone no longer wrecks, and the steering loss, traffic, and squeeze were added (all run, on NTSC-U with opponents placed by the test) |
 | Collisions > Opponents take the full hit |  | NTSC-U | PAL | With Takedowns, a strong hit wrecks outright (added November 28, run) |
 | Collisions > Opponents do not swerve away from you | NTSC-U |  | PAL |  |
 | Collisions > Boost rewards: TAKEDOWN! |  | NTSC-U | PAL | Changed after the hand test |
