@@ -1,22 +1,22 @@
 # Test coverage
 
-Every toggle in the published files and where it has been seen working, as of November 23, 2026.
+Every toggle in the published files and where it has been seen working, as of November 28, 2026.
 
-- **Seen by the owner:** the project's owner played with the toggle on and reported that it works.
+- **Played by hand:** played with the toggle on and found working. *Build not recorded* marks a hand test whose build was not noted.
 - **Seen in scripted runs only:** a scripted emulator run showed the toggle's effect, on screen or in the game's state. It has not been played by hand.
 - **Not run:** the toggle has not been run on that build. Its addresses were located in that build's executable and checked against the original instructions, as for every toggle.
 
 ## Burnout 2: Point of Impact (PS2)
 
-Builds: NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo. *Aug 31*, *Aug 5*, *July 29*, and *July 27* are the 2002 prototypes. *Build not recorded* marks an owner report that did not name the build.
+Builds: NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo. *Aug 31*, *Aug 5*, *July 29*, and *July 27* are the 2002 prototypes.
 
-| Toggle | Seen by the owner | Seen in scripted runs only | Not run | Notes |
+| Toggle | Played by hand | Seen in scripted runs only | Not run | Notes |
 |---|---|---|---|---|
 | Text > Fix typos and capitalization |  | NTSC-U | the other 6 | Two of the fixed strings seen |
 | Developer cameras (enable one) > Top-down (replaces bumper camera) | Aug 31 NTSC-U |  | the other 10 |  |
 | Developer cameras (enable one) > Low top-down (replaces bumper camera) | Aug 31 NTSC-U |  | the other 10 |  |
 | Developer cameras (enable one) > Free camera (replaces bumper camera) | Aug 31 NTSC-U |  | the other 10 |  |
-| Progression > Unlock everything and award all medals | Aug 31 NTSC-U | NTSC-U | the other 8 | The medals and trophies were added after the owner's pass |
+| Progression > Unlock everything and award all medals | Aug 31 NTSC-U | NTSC-U | the other 8 | The medals and trophies were added after the hand test |
 | Front end > Skip the startup logos |  | NTSC-U, Aug 31 PAL, Aug 5, July 29 | the other 7 |  |
 | Front end > Skip the press-Start screen | July 29, July 27 | NTSC-U, Aug 31 PAL, Aug 5 | the other 6 |  |
 | Front end > Force metric distances (km) | Aug 31 NTSC-U | NTSC-U | the other 8 |  |
@@ -30,24 +30,24 @@ Builds: NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 
 | HUD > Hide rival position markers |  | NTSC-U | the other 10 |  |
 | HUD > Hide a wrecked rival's position marker | build not recorded | NTSC-U | the other 10 |  |
 | HUD > Hide pursuit markers | Aug 31 NTSC-U |  | the other 9 |  |
-| Audio > Mute HUD sound cues | Aug 31 NTSC-U |  | the other 10 | The Pursuit health chime was added after the owner's pass |
+| Audio > Mute HUD sound cues | Aug 31 NTSC-U |  | the other 10 | The Pursuit health chime was added after the hand test |
 | Audio > Mute the race countdown and timer voice | Aug 31 NTSC-U |  | the other 10 |  |
 | Vehicle lights (enable one) > Always on |  | NTSC-U, NTSC-J, July 29, July 27 | the other 7 |  |
 | Vehicle lights (enable one) > Always off |  | NTSC-U | the other 10 |  |
 | Visual > Stop police lights strobing | Aug 31 NTSC-U |  | the other 9 |  |
 | Visual > Remove motion blur |  | NTSC-U, PAL | the other 9 |  |
 | Visual > Remove the glow (bloom) |  | NTSC-U | the other 10 | No visible change found in the scenes run |
-| Gameplay > Disable the race timer | PAL demo | NTSC-U, Aug 5, July 29 | the other 7 | Changed after the owner's pass |
-| Collisions > Takedowns (wreck opponents by impact) | Aug 31 NTSC-U, Aug 5, build not recorded | NTSC-U, NTSC-J, Aug 31 PAL, July 29, July 27, PAL demo | Korea, PAL, PAL reissue | Changed after the owner's passes |
-| Collisions > Plow through light traffic | Aug 31 NTSC-U, build not recorded | NTSC-U, NTSC-J, Aug 31 PAL | Korea, PAL, PAL reissue | Changed after the owner's passes |
+| Gameplay > Disable the race timer | PAL demo | NTSC-U, Aug 5, July 29 | the other 7 | Changed after the hand test |
+| Gameplay > Hardcore: a wreck is final |  | NTSC-U, PAL | the other 4 | PAL in French, German, Italian, and Spanish; the music pause, added on November 28, was run on NTSC-U |
+| Collisions > Takedowns (wreck opponents by impact) | Aug 31 NTSC-U, Aug 5, build not recorded | NTSC-U, NTSC-J, Aug 31 PAL, July 29, July 27, PAL demo | Korea, PAL, PAL reissue | Reworked on November 28 on every build but July 29 and July 27 (wrecks by wall, traffic, or squeeze); the rework was run on NTSC-U only. On the prototypes and the demo it now shows TAKEDOWN! |
+| Collisions > Plow through light traffic | NTSC-U, Aug 31 NTSC-U, build not recorded | NTSC-J, Aug 31 PAL | Korea, PAL, PAL reissue | Freeing the oldest wreck was added after the hand tests and run on NTSC-U |
 | Collisions > Plow through light traffic also in Crash mode |  | NTSC-U | the other 6 |  |
-| Collisions > Hardcore: a wreck is final |  | NTSC-U, PAL | the other 4 | PAL in French, German, Italian, and Spanish |
-| Collisions > Opponents take the full hit | build not recorded |  | the other 11 |  |
+| Collisions > Opponents take the full hit | build not recorded |  | the other 11 | The outright wreck with Takedowns was added on November 28 and run on NTSC-U |
 | Collisions > Opponents do not swerve away from you |  |  | all 11 |  |
 | Collisions > Boost rewards: TAKEDOWN! and MAD LAD | build not recorded | NTSC-U | the other 5 |  |
 | Collisions > Drive through chevron and X walls |  | NTSC-U | the other 10 |  |
-| Collisions > Remove the wrong-way wall |  | NTSC-U, PAL, Aug 5, July 29, July 27, PAL demo | the other 5 |  |
-| Visual damage > Panels break off in every mode | build not recorded | NTSC-U, PAL, Aug 5, July 29, July 27, PAL demo | the other 5 | Changed after the owner's pass |
+| Collisions > Remove the wrong-way wall | NTSC-U | PAL, Aug 5, July 29, July 27, PAL demo | the other 5 |  |
+| Visual damage > Panels break off in every mode | build not recorded | NTSC-U, PAL, Aug 5, July 29, July 27, PAL demo | the other 5 | Changed after the hand tests; clearing the parts left behind (NTSC-U and PAL families only) was run on NTSC-U |
 | Opponents > Opponents drive cars of any class |  | July 29 | the other 10 |  |
 | Opponents > Opponents may drive cars you have not unlocked |  |  | all 10 |  |
 | Opponents > Opponents drive your car |  | NTSC-U | the other 10 |  |
@@ -98,12 +98,11 @@ Builds: NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 
 | Fixes > Wrecked cars' engines go quiet | build not recorded | Aug 5, July 29 | July 27, PAL demo | Scripted runs: the player's own wreck only |
 | HUD > Hide the version text |  | Aug 5, July 29, July 27 |  |  |
 | Audio > Horn button switches the police siren | build not recorded | Aug 5, July 29, July 27 |  |  |
-| Collisions > Show TAKEDOWN! when you take an opponent down |  | Aug 5, July 29, July 27, PAL demo |  |  |
 | Traffic density (enable one) > Sparse (up to 64 vehicles) |  |  | Aug 5 |  |
 | Traffic density (enable one) > Maximum (up to 254 vehicles) |  |  | Aug 5 |  |
 | Front end > Restore the Memory Card (Load/Save) menu entry |  | July 29 | July 27 |  |
 | Crash mode > Single Player | July 29 | July 27 |  | On July 27, the menu entry only |
-| Fixes > Fix July 29 sound bugs |  | July 29 |  |  |
+| Fixes > Fix July 29 sound bugs |  | July 29 |  | The Restart, skid, and post-race chime fixes were added on November 28 and run |
 | Fixes > Restore the music | July 29 |  |  |  |
 | Front end > Restore the Records menu |  |  | all 2 |  |
 | Audio > Classic and Gangster opponents use the Hot Rod engine sound |  |  | all 2 |  |
@@ -111,7 +110,7 @@ Builds: NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 
 | Audio > No turbo blow-off hiss |  |  | all 2 |  |
 | Single Player > Restore Time Attack and Face Off |  | July 29, July 27 |  | The menu entries only |
 | Multi Player > Restore two-player Race, Face Off and Pursuit |  |  | all 2 |  |
-| Fixes > Fix July 27 sound bugs | July 27 |  |  | The pause-menu part was added after the owner's pass |
+| Fixes > Fix July 27 sound bugs | July 27 |  |  | The pause-menu, Restart, and post-race chime parts were added after the hand test; the last two have not been run |
 | Front end > Restore the main menu | PAL demo |  |  |  |
 | Refresh rate > Run at 60 Hz |  |  | PAL demo |  |
 
@@ -119,7 +118,7 @@ Builds: NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 
 
 Builds: NTSC-U (`GB4E51`) and PAL (`GB4P51`).
 
-| Toggle | Seen by the owner | Seen in scripted runs only | Not run | Notes |
+| Toggle | Played by hand | Seen in scripted runs only | Not run | Notes |
 |---|---|---|---|---|
 | Text > Fix typos and capitalization |  |  | all 2 |  |
 | Developer cameras (enable one) > Top-down (replaces bumper camera) |  | NTSC-U | PAL |  |
@@ -146,11 +145,11 @@ Builds: NTSC-U (`GB4E51`) and PAL (`GB4P51`).
 | Visual > Stop police lights strobing |  |  | all 2 |  |
 | Visual > Remove motion blur |  | NTSC-U | PAL |  |
 | Gameplay > Disable the race timer |  | NTSC-U | PAL |  |
-| Collisions > Takedowns (wreck opponents by impact) | NTSC-U |  | PAL |  |
-| Collisions > Hardcore: a wreck is final |  | NTSC-U | PAL | In English |
-| Collisions > Opponents take the full hit |  | NTSC-U | PAL | Changed after the owner's pass |
+| Gameplay > Hardcore: a wreck is final |  | NTSC-U | PAL | In English; the music pause, added on November 28, was run |
+| Collisions > Takedowns (wreck opponents by impact) | NTSC-U |  | PAL | Changed on November 28: a hit alone no longer wrecks (run) |
+| Collisions > Opponents take the full hit |  | NTSC-U | PAL | With Takedowns, a strong hit wrecks outright (added November 28, run) |
 | Collisions > Opponents do not swerve away from you | NTSC-U |  | PAL |  |
-| Collisions > Boost rewards: TAKEDOWN! |  | NTSC-U | PAL | Changed after the owner's pass |
+| Collisions > Boost rewards: TAKEDOWN! |  | NTSC-U | PAL | Changed after the hand test |
 | Collisions > Drive through chevron and X walls |  |  | all 2 |  |
 | Collisions > Remove the wrong-way wall |  |  | all 2 |  |
 | Visual damage > Panels break off in every mode |  |  | all 2 |  |
@@ -199,10 +198,11 @@ Builds: NTSC-U (`GB4E51`) and PAL (`GB4P51`).
 
 Builds: NTSC-U, PAL, NTSC-J (Jan 3 2002), NTSC-U demo, PAL demo.
 
-| Toggle | Seen by the owner | Seen in scripted runs only | Not run | Notes |
+| Toggle | Played by hand | Seen in scripted runs only | Not run | Notes |
 |---|---|---|---|---|
+| Progression > Unlock everything |  | NTSC-U | PAL |  |
 | Front end > Play attract demos to the end |  | NTSC-U, NTSC-J (Jan 3 2002), NTSC-U demo, PAL demo | PAL |  |
-| Starting position (enable one) > 1st (front) |  | NTSC-U, PAL, NTSC-J (Jan 3 2002), NTSC-U demo, PAL demo |  |  |
+| Starting position (enable one) > 1st (front) | build not recorded | NTSC-U, PAL, NTSC-J (Jan 3 2002), NTSC-U demo, PAL demo |  |  |
 | Starting position (enable one) > 2nd |  | NTSC-U, PAL | NTSC-J (Jan 3 2002), NTSC-U demo, PAL demo |  |
 | Starting position (enable one) > 3rd |  | NTSC-U, PAL | NTSC-J (Jan 3 2002), NTSC-U demo, PAL demo |  |
 
@@ -210,7 +210,7 @@ Builds: NTSC-U, PAL, NTSC-J (Jan 3 2002), NTSC-U demo, PAL demo.
 
 Builds: NTSC-U (`GBOE51`) and PAL (`GBOP51`).
 
-| Toggle | Seen by the owner | Seen in scripted runs only | Not run | Notes |
+| Toggle | Played by hand | Seen in scripted runs only | Not run | Notes |
 |---|---|---|---|---|
 | Starting position (enable one) > 1st (front) |  | NTSC-U, PAL |  |  |
 | Starting position (enable one) > 2nd |  | NTSC-U, PAL |  |  |
@@ -218,11 +218,11 @@ Builds: NTSC-U (`GBOE51`) and PAL (`GBOP51`).
 
 ## Totals
 
-Counted per toggle and build. Owner reports that did not name the build are not counted.
+Counted per toggle and build. Hand tests whose build was not noted are not counted.
 
-| Game | Toggle-build pairs | Seen by the owner | Scripted runs only | Not run |
+| Game | Toggle-build pairs | Played by hand | Scripted runs only | Not run |
 |---|---|---|---|---|
-| Burnout 2: Point of Impact (PS2) | 845 | 22 | 102 | 721 |
+| Burnout 2: Point of Impact (PS2) | 841 | 24 | 96 | 721 |
 | Burnout 2: Point of Impact (GameCube) | 146 | 5 | 28 | 113 |
-| Burnout (PS2) | 20 | 0 | 13 | 7 |
+| Burnout (PS2) | 22 | 0 | 14 | 8 |
 | Burnout (GameCube) | 6 | 0 | 6 | 0 |

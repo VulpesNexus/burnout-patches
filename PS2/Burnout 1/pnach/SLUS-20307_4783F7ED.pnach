@@ -1,6 +1,31 @@
 gametitle=Burnout (NTSC-U) [SLUS-20307]
 comment=Burnout patches. Every toggle is off by default; enable the ones you want in PCSX2's patch list.
 
+[Progression\Unlock everything]
+author=Vixen420
+description=Unlocks every car, track and Grand Prix (the marathons included), Face Off, Survival, the credits and the game's other locked extras, on boot and when a saved game loads. Saving while it is on writes all of this into the save for good; back up your memory card first if you want to keep a normal progression.
+patch=0,EE,0012F8EC,word,24030000
+patch=0,EE,0012F914,word,24030000
+patch=0,EE,0012F934,word,24040000
+patch=0,EE,0012F964,word,24030000
+patch=0,EE,0012F980,word,24020000
+patch=0,EE,0013FC78,word,ACA00000
+patch=0,EE,0013FC7C,word,ACA00004
+patch=0,EE,0013FCAC,word,ACA00000
+patch=0,EE,0013FCB0,word,ACA00004
+patch=0,EE,0013FCE0,word,ACA00000
+patch=0,EE,0013FCE4,word,ACA00004
+patch=0,EE,0013FD58,word,AC600000
+patch=0,EE,0013FD5C,word,AC600004
+patch=0,EE,0013FD60,word,AC600008
+patch=0,EE,0013FD64,word,AC60000C
+patch=0,EE,0013FD80,word,AC20B29C
+patch=0,EE,0013FD90,word,AC20B2A0
+patch=0,EE,0013FDA0,word,AC20B2A4
+patch=0,EE,0013FDB0,word,AC20B2A8
+patch=0,EE,0013FDBC,word,AC400000
+patch=0,EE,0013FDC0,word,AC400004
+
 [Front end\Play attract demos to the end]
 author=Vixen420
 description=The attract demos at the title screen play to the end instead of cutting back to the title a few seconds in. Cars may drift off their recorded line and hit things late in a demo.
