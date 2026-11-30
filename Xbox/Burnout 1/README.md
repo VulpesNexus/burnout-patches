@@ -35,5 +35,5 @@ use_dsp = true
 
 - *Unlock everything* changes saves for good: a profile saved while it is on keeps the unlocks.
 - The 2002-03-07 PAL review image is another build and is not covered.
-- A PAL Burnout 2 disc did not start in the project's xemu setup (an NTSC console identity); Burnout's PAL executable was not examined for the same check. The cause is being checked, and no workaround is provided here.
+- Burnout's PAL disc started in the project's xemu setup with no change to its start-up code (its test copy also had North America added to its region flags; whether that was needed was not checked). Burnout 2 needs its *Skip the disc check (for xemu)* toggle; Burnout's executable was not examined for that check.
 - What was seen working is in [docs/EVIDENCE.md](../../docs/EVIDENCE.md).

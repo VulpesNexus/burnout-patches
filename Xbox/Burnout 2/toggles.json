@@ -16,6 +16,27 @@
  ],
  "toggles": [
   {
+   "id": "fixes.skip-disc-check",
+   "label": "Fixes\\Skip the disc check (for xemu)",
+   "group": "Fixes",
+   "name": "Skip the disc check (for xemu)",
+   "ps2_id": "fixes.skip-disc-check",
+   "confidence": "high",
+   "exclusive": false,
+   "description": "The game no longer checks the disc's authentication at start-up, which xemu does not answer; without this, a disc image that has not been edited before does not start in xemu. On a real console the check is part of the disc's copy protection.",
+   "evidence": "XAPI start-up: 0x000E60AA calls 0x000E5E79, then test eax,eax; jge 0x000E60B8, else it calls 0x000E5D5D with zeros and the title returns to the dashboard (decoded). 0x000E5E79 opens \\Device\\CdRom0 (NtOpenFile), sends SCSI pass-through requests (NtDeviceIoControlFile, IOCTL 0x4D014: MODE SENSE(10) page 0x3E, then command 0xAD when the certificate flag at +0x1D8 has bit 0) and compares the reply with the certificate; it reads no region or video standard (decoded). X13-palboot-noregion (PAL executable unchanged, NTSC console identity): entry point in 1.3 s, no settings initializer in 240 s. X13-palboot-mediaonly (EB at 0x000E60B1 only, region flags untouched): settings initializer in 3.9 s. X13-palboot-palid (unchanged executable, EEPROM with the PAL video standard): no settings initializer in 240 s (all observed). The held NTSC-U dump has EB here, but its .text digest in the XBE header matches only with 7D restored, so the byte was changed after the executable was signed (observed); an untouched NTSC-U disc keeps the check.",
+   "patches": [
+    {
+     "va": "0x000E60B1",
+     "offset": "0x000D60B1",
+     "old": "7D05",
+     "new": "EB05",
+     "note": "jge -> jmp: the media check result is ignored",
+     "may_hold_new": true
+    }
+   ]
+  },
+  {
    "id": "text.fixes-english",
    "label": "Text\\Fix typos and capitalization",
    "group": "Text",

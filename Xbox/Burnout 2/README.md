@@ -4,10 +4,10 @@ A patcher kit and toggle data for the retail NTSC-U and PAL discs, for use in xe
 
 There are two ways to apply the same toggles:
 
-- **The app, Burnout xemu Toggles (BxT)**, for Windows, with no command line. Download *BurnoutXemuToggles-2026.12.01-windows-x64.zip* from the [bxt-2026.12.01 release](https://github.com/VulpesNexus/burnout-patches/releases/tag/bxt-2026.12.01), unzip it, and run *BurnoutXemuToggles.exe* inside the *BurnoutXemuToggles* folder (keep the folder whole). It carries its own copy of this folder's 103 toggles, so it needs neither Python nor the files below. Its tabs pick the disc image and the toggles, write them into *NAME.patched.iso* beside the image (the original is never written), check xemu's audio settings, start xemu, and clear profiles the game shows as "unusable". It knows Burnout 2 only; for Burnout, use the kit.
+- **The app, Burnout xemu Toggles (BxT)**, for Windows, with no command line. Download *BurnoutXemuToggles-2026.12.01.2-windows-x64.zip* from the [bxt-2026.12.01.2 release](https://github.com/VulpesNexus/burnout-patches/releases/tag/bxt-2026.12.01.2), unzip it, and run *BurnoutXemuToggles.exe* inside the *BurnoutXemuToggles* folder (keep the folder whole). It carries its own copy of this folder's 104 toggles, so it needs neither Python nor the files below. Its tabs pick the disc image and the toggles, write them into *NAME.patched.iso* beside the image (the original is never written), check xemu's audio settings, start xemu, and clear profiles the game shows as "unusable". It knows Burnout 2 only; for Burnout, use the kit.
 - **The kit** in this folder, with Python 3, described below.
 
-- `toggles.json`: the 103 toggles, each with its description and the bytes it changes.
+- `toggles.json`: the 104 toggles, each with its description and the bytes it changes.
 - `xbepatch.py`: the patcher for a single *default.xbe*.
 - `patchiso.py`, `isotool.py`, `xdvdfs.py`: write the toggles into a copy of a disc image in one step.
 - `clear_profiles.py`: clears profiles the game shows as "unusable".
@@ -48,5 +48,5 @@ If the file already has an `[audio]` section, change the two lines in it.
 
 - *Unlock everything and award all medals* changes saves for good: a profile saved while it is on keeps the unlocks. Back up your saves first.
 - *Takedowns* and *Opponents take the full hit* keep their working tables in the executable's header page, past the header. They were tested in xemu and not on a console.
-- The PAL disc did not start in the project's xemu setup, which uses an NTSC console identity. The cause is being checked, and no workaround is provided here.
+- At start-up the game asks the disc drive to authenticate the disc, and xemu's drive does not answer, so an image that has not been edited before goes back to the dashboard, NTSC-U and PAL alike. Tick *Fixes\Skip the disc check (for xemu)* for such an image. The region and the console's video standard play no part. Some dumps already have the check skipped; the patcher then leaves that byte as it found it, and reverting never puts the check back.
 - What was and was not seen working, per build, is in [docs/EVIDENCE.md](../../docs/EVIDENCE.md).

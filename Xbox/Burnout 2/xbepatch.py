@@ -151,7 +151,7 @@ def identify(doc, digest):
 
 #: Each known build's XBE certificate: (title id, game region bits). Observed 2026-11-27 in the held
 #: executables: both 0x41430019; game region 0x1 (North America) in NTSC-U, 0x4 (rest of world) in PAL.
-#: Their code and data sections differ only at 0x000E60B1, which no toggle touches, so the toggle sites
+#: Their code and data sections differ only at 0x000E60B1, which only the disc-check toggle (X13, 2026-12-01, flagged may_hold_new) touches, so the other toggle sites
 #: cannot tell the two apart and the certificate names the build. A data file may carry the same as
 #: "certificate": [title id, region] in a build entry.
 BUILD_CERTS = {'ntscu': (0x41430019, 0x1), 'pal': (0x41430019, 0x4)}
@@ -186,7 +186,7 @@ def site_mismatches(doc, img):
             except XbeError as e:
                 bad.append((t, str(e)))
                 break
-            if cur != p['_old']:
+            if cur != p['_old'] and not (cur == p['_new'] and p.get('may_hold_new')):
                 bad.append((t, 'VA 0x%08X: found %s, expected %s' % (p['_va'], cur.hex().upper(), p['old'])))
                 break
     return bad
@@ -391,8 +391,13 @@ def cmd_apply(a, doc):
             print('--all-high leaves out toggles that change a save (pick them with --enable): %s' % '; '.join(named))
     items = placed(img, chosen)
     check_overlaps(items)
-    for off, n, t, p in items:
+    already = []   # (2026-12-01, X13) sites flagged may_hold_new that already hold the new bytes: left as found
+    for off, n, t, p in list(items):
         cur = data[off:off + n]
+        if cur == p['_new'] and cur != p['_old'] and p.get('may_hold_new'):
+            already.append((off, n, t, p))
+            items.remove((off, n, t, p))
+            continue
         if cur != p['_old']:
             what = 'already patched by this toggle' if cur == p['_new'] else 'unexpected bytes'
             raise XbeError('toggle "%s": %s at VA 0x%08X (file 0x%X): found %s, expected %s' % (
@@ -410,7 +415,10 @@ def cmd_apply(a, doc):
         'output': {'name': Path(a.out).name, 'sha256': sha256(out)},
         'toggles': [{'id': t['id'], 'label': t['label'], 'confidence': t['confidence'],
                      'patches': [{'va': '0x%08X' % p['_va'], 'offset': '0x%X' % off, 'old': p['old'], 'new': p['new']}
-                                 for off, n, t2, p in items if t2 is t]} for t in chosen],
+                                 for off, n, t2, p in items if t2 is t]} |
+                    ({'already_set': [{'va': '0x%08X' % p['_va'], 'offset': '0x%X' % off, 'bytes': p['new']}
+                                      for off, n, t2, p in already if t2 is t]} if any(t2 is t for _o, _n, t2, _p in already) else {})
+                    for t in chosen],
         'not_updated': 'XBE header signature and section digests were left as they were',
     }
     write_atomic(a.out, out)
@@ -419,7 +427,9 @@ def cmd_apply(a, doc):
     if by == 'sites':
         print('note: ' + SITES_NOTE % short_name(b))
     for t in chosen:
-        print('  applied [%s] %s (%d site%s)' % (t['confidence'], t['label'], len(t['patches']), '' if len(t['patches']) == 1 else 's'))
+        k = sum(1 for _o, _n, t2, _p in already if t2 is t)
+        print('  applied [%s] %s (%d site%s)%s' % (t['confidence'], t['label'], len(t['patches']), '' if len(t['patches']) == 1 else 's',
+                                                    ', %d already set, left as found' % k if k else ''))
     print('output %s sha256 %s' % (Path(a.out).name, rec['output']['sha256']))
     print('sidecar %s' % (Path(a.out).name + SIDECAR_SUFFIX))
     stale = Xbe(out).stale_digests()
@@ -487,6 +497,8 @@ def cmd_verify(a, doc):
             ok = False
         for t in rec['toggles']:
             good = all(data[off:off + len(new)] == new for t2, off, old, new in sidecar_patches({'toggles': [t]}))
+            good &= all(data[int(s['offset'], 16):int(s['offset'], 16) + len(bytes.fromhex(s['bytes']))] == bytes.fromhex(s['bytes'])
+                        for s in t.get('already_set', []))
             print('  %s %s' % ('ok  ' if good else 'FAIL', t['label']))
             ok &= good
         print('input was %s (%s), sha256 %s' % (rec['input']['name'], rec['input']['build'] or 'unknown build', rec['input']['sha256']))

@@ -8,7 +8,7 @@ Quality-of-life patches for the Burnout games. Every toggle is off by default; y
 - `PS2/Burnout 2/textures/`: PCSX2 texture replacements for the km/h speedometer dials. A toggle that needs them says so in its description.
 - `GameCube/Burnout 1/ini/` and `GameCube/Burnout 2/ini/`: Dolphin game settings files with the toggles, as Dolphin patches.
 - `GameCube/Burnout 2/textures/`: Dolphin texture replacements for the km/h speedometer dials.
-- `Xbox/Burnout 2/`: a patcher kit and the toggle data for xemu. `Xbox/Burnout 1/`: the toggle data for Burnout, used with that kit. For Burnout 2 there is also a Windows app that applies the same toggles without Python, **Burnout xemu Toggles (BxT)**, a download on the [bxt-2026.12.01 release](https://github.com/VulpesNexus/burnout-patches/releases/tag/bxt-2026.12.01).
+- `Xbox/Burnout 2/`: a patcher kit and the toggle data for xemu. `Xbox/Burnout 1/`: the toggle data for Burnout, used with that kit. For Burnout 2 there is also a Windows app that applies the same toggles without Python, **Burnout xemu Toggles (BxT)**, a download on the [bxt-2026.12.01.2 release](https://github.com/VulpesNexus/burnout-patches/releases/tag/bxt-2026.12.01.2).
 
 ## Builds
 

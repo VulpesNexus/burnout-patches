@@ -258,6 +258,7 @@ Builds: NTSC-U and PAL. Every run was in xemu. The PAL runs used an NTSC console
 
 | Toggle | Played by hand | Seen in scripted runs only | Not run | Notes |
 |---|---|---|---|---|
+| Fixes > Skip the disc check (for xemu) |  | PAL | NTSC-U |  |
 | Text > Fix typos and capitalization |  |  | all 2 |  |
 | Developer cameras (enable one) > Top-down (replaces bumper camera) |  | NTSC-U, PAL |  |  |
 | Developer cameras (enable one) > Low top-down (replaces bumper camera) |  | NTSC-U, PAL |  |  |
@@ -404,7 +405,7 @@ Counted per toggle and build. Hand tests whose build was not noted are not count
 |---|---|---|---|---|
 | Burnout 2: Point of Impact (PS2) | 1147 | 24 | 250 | 873 |
 | Burnout 2: Point of Impact (GameCube) | 206 | 5 | 84 | 117 |
-| Burnout 2: Point of Impact (Xbox) | 206 | 0 | 105 | 101 |
+| Burnout 2: Point of Impact (Xbox) | 208 | 0 | 106 | 102 |
 | Burnout (PS2) | 23 | 0 | 23 | 0 |
 | Burnout (GameCube) | 8 | 0 | 8 | 0 |
 | Burnout (Xbox) | 8 | 0 | 8 | 0 |

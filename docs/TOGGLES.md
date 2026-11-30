@@ -36,6 +36,7 @@ The retail PS2 files (NTSC-U, PAL, and NTSC-J), and the GameCube and Xbox files,
 
 ### The QoL toggles
 
+- Skip the disc check (Xbox only, for xemu): the game no longer checks the disc's authentication at start-up, which xemu does not answer. Without it, a disc image that has not been edited before does not start in xemu, on any region.
 - Developer cameras: top-down, low top-down, and free camera, each replacing the bumper camera.
 - Progression: unlock everything and award every gold medal and trophy (persists into your save if you save while it is on).
 - Front end: skip the startup logos; skip the press-Start screen; metric distances; play the attract demos to the end instead of cutting back to the title after a few seconds; no attract demos when the title screen or menus are left idle. PAL also gets *Refresh rate*: always 50 Hz or always 60 Hz, which skips the 50/60 Hz prompt.
