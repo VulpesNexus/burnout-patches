@@ -1,14 +1,39 @@
 gametitle=Burnout (NTSC-J, January 3, 2002 build) [SLPM-65088]
-comment=Burnout patches. Every toggle is off by default; enable the ones you want in PCSX2's patch list.
+comment=Burnout patches. Every toggle is off by default; enable the ones you want in the game's Cheats list (PCSX2 2.6 or later).
+
+[Progression\Unlock everything]
+author=Vixen420
+description=Unlocks every car, track and Grand Prix (the marathons included), Face Off, Survival, the credits and the game's other locked extras, on boot and when a saved game loads. Saving while it is on writes all of this into the save for good; back up your memory card first if you want to keep a normal progression.
+patch=3,EE,0012FD3C,word,24030000
+patch=3,EE,0012FD64,word,24030000
+patch=3,EE,0012FD84,word,24040000
+patch=3,EE,0012FDB4,word,24030000
+patch=3,EE,0012FDD0,word,24020000
+patch=3,EE,00140408,word,ACA00000
+patch=3,EE,0014040C,word,ACA00004
+patch=3,EE,0014043C,word,ACA00000
+patch=3,EE,00140440,word,ACA00004
+patch=3,EE,00140470,word,ACA00000
+patch=3,EE,00140474,word,ACA00004
+patch=3,EE,001404E8,word,AC600000
+patch=3,EE,001404EC,word,AC600004
+patch=3,EE,001404F0,word,AC600008
+patch=3,EE,001404F4,word,AC60000C
+patch=3,EE,00140510,word,AC20B29C
+patch=3,EE,00140520,word,AC20B2A0
+patch=3,EE,00140530,word,AC20B2A4
+patch=3,EE,00140540,word,AC20B2A8
+patch=3,EE,0014054C,word,AC400000
+patch=3,EE,00140550,word,AC400004
 
 [Front end\Play attract demos to the end]
 author=Vixen420
 description=The attract demos at the title screen play to the end instead of cutting back to the title a few seconds in. Cars may drift off their recorded line and hit things late in a demo.
-patch=0,EE,00165100,word,10000037
+patch=3,EE,00165100,word,10000037
 
 [Starting position (enable one)\1st (front)]
 author=Vixen420
-description=Single Race and Grand Prix with three opponents: you start at the front of the grid. The opponents move to other slots too. Change it with the game shut down, then boot.
+description=Single Race and Grand Prix with three opponents: you start at the front of the grid. The opponents move to other slots too. Takes effect from the next race; to turn it off, untick it and restart the game.
 patch=1,EE,2015E7D4,extended,3A220000
 patch=1,EE,2015E7D8,extended,00029840
 patch=1,EE,2015E7DC,extended,02621021
@@ -92,7 +117,7 @@ patch=1,EE,2015E7D4,extended,3A220003
 
 [Starting position (enable one)\2nd]
 author=Vixen420
-description=Single Race and Grand Prix with three opponents: you start second on the grid. The opponents move to other slots too. Change it with the game shut down, then boot.
+description=Single Race and Grand Prix with three opponents: you start second on the grid. The opponents move to other slots too. Takes effect from the next race; to turn it off, untick it and restart the game.
 patch=1,EE,2015E7D4,extended,3A220000
 patch=1,EE,2015E7D8,extended,00029840
 patch=1,EE,2015E7DC,extended,02621021
@@ -176,7 +201,7 @@ patch=1,EE,2015E7D4,extended,3A220002
 
 [Starting position (enable one)\3rd]
 author=Vixen420
-description=Single Race and Grand Prix with three opponents: you start third on the grid. The opponents move to other slots too. Change it with the game shut down, then boot.
+description=Single Race and Grand Prix with three opponents: you start third on the grid. The opponents move to other slots too. Takes effect from the next race; to turn it off, untick it and restart the game.
 patch=1,EE,2015E7D4,extended,3A220000
 patch=1,EE,2015E7D8,extended,00029840
 patch=1,EE,2015E7DC,extended,02621021

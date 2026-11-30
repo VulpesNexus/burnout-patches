@@ -1,14 +1,14 @@
 gametitle=Burnout (PAL demo) [SLED-50617]
-comment=Burnout patches. Every toggle is off by default; enable the ones you want in PCSX2's patch list.
+comment=Burnout patches. Every toggle is off by default; enable the ones you want in the game's Cheats list (PCSX2 2.6 or later).
 
 [Front end\Play attract demos to the end]
 author=Vixen420
 description=The attract demos at the title screen play to the end instead of cutting back to the title a few seconds in. Cars may drift off their recorded line and hit things late in a demo.
-patch=0,EE,001ED8D0,word,10000037
+patch=3,EE,001ED8D0,word,10000037
 
 [Starting position (enable one)\1st (front)]
 author=Vixen420
-description=Single Race and Grand Prix with three opponents: you start at the front of the grid. The opponents move to other slots too. Change it with the game shut down, then boot.
+description=Single Race and Grand Prix with three opponents: you start at the front of the grid. The opponents move to other slots too. Takes effect from the next race; to turn it off, untick it and restart the game.
 patch=1,EE,201E7074,extended,3A220000
 patch=1,EE,201E7078,extended,00029840
 patch=1,EE,201E707C,extended,02621021
@@ -161,7 +161,7 @@ patch=1,EE,201E7074,extended,3A220003
 
 [Starting position (enable one)\2nd]
 author=Vixen420
-description=Single Race and Grand Prix with three opponents: you start second on the grid. The opponents move to other slots too. Change it with the game shut down, then boot.
+description=Single Race and Grand Prix with three opponents: you start second on the grid. The opponents move to other slots too. Takes effect from the next race; to turn it off, untick it and restart the game.
 patch=1,EE,201E7074,extended,3A220000
 patch=1,EE,201E7078,extended,00029840
 patch=1,EE,201E707C,extended,02621021
@@ -314,7 +314,7 @@ patch=1,EE,201E7074,extended,3A220002
 
 [Starting position (enable one)\3rd]
 author=Vixen420
-description=Single Race and Grand Prix with three opponents: you start third on the grid. The opponents move to other slots too. Change it with the game shut down, then boot.
+description=Single Race and Grand Prix with three opponents: you start third on the grid. The opponents move to other slots too. Takes effect from the next race; to turn it off, untick it and restart the game.
 patch=1,EE,201E7074,extended,3A220000
 patch=1,EE,201E7078,extended,00029840
 patch=1,EE,201E707C,extended,02621021
