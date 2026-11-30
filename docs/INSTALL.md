@@ -43,7 +43,11 @@ The dial then reads km/h in every race, whichever toggles are on; remove the fol
 
 ## Xbox (patcher kit, for xemu)
 
-`Xbox/Burnout 2/` holds a patcher kit and the toggle data; `Xbox/Burnout 1/` holds the toggle data for Burnout, used with the same kit. See the README in each folder. In short:
+`Xbox/Burnout 2/` holds a patcher kit and the toggle data; `Xbox/Burnout 1/` holds the toggle data for Burnout, used with the same kit. See the README in each folder.
+
+For Burnout 2 there is also a Windows app, **Burnout xemu Toggles (BxT)**, which does the same with no command line and no Python: download *BurnoutXemuToggles-2026.12.01-windows-x64.zip* from the [bxt-2026.12.01 release](https://github.com/VulpesNexus/burnout-patches/releases/tag/bxt-2026.12.01), unzip it, and run *BurnoutXemuToggles.exe* in its folder. It writes the toggles into *NAME.patched.iso* beside your image, checks xemu's audio settings (step 3 below) and can start xemu with the patched copy. The [Xbox/Burnout 2 README](../Xbox/Burnout%202/README.md) says more.
+
+With the kit, in short:
 
 1. You need your own dump of the game's disc image (Burnout 2: retail NTSC-U or PAL) and Python 3.
 2. The kit writes the toggles you pick into a copy of the image (`python -B patchiso.py "GAME.iso" "Toggle name" ...`); the original is never written. Run it with no toggle names to put the original executable back in the copy.
