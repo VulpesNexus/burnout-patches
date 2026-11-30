@@ -64,5 +64,6 @@ Quality-of-life patches for the Burnout games. Every toggle is off by default; y
 - [docs/INSTALL.md](docs/INSTALL.md): installing the files in PCSX2, Dolphin, and xemu, and the km/h speedometer dials.
 - [docs/TOGGLES.md](docs/TOGGLES.md): what the toggles do, and which builds have which.
 - [docs/EVIDENCE.md](docs/EVIDENCE.md): every toggle, and whether it has been seen working by hand, in scripted runs only, or not run on each build.
+- An interactive table of every toggle on every build and console, and whether each has been seen working: [Patch coverage](https://claude.ai/artifact/TWCDYuCvuLsrQqribGiaNH).
 
 Every address in the toggles was located in each build's executable and checked against the original instruction it replaces.

@@ -2,6 +2,8 @@
 
 Every toggle in the published files and where it has been seen working, as of December 1, 2026.
 
+An interactive table of the same, with every toggle on every build and console: [Patch coverage](https://claude.ai/artifact/TWCDYuCvuLsrQqribGiaNH). This page is the authoritative list.
+
 - **Played by hand:** played with the toggle on and found working. *Build not recorded* marks a hand test whose build was not noted.
 - **Seen in scripted runs only:** a scripted emulator run showed the toggle's effect, on screen or in the game's state. It has not been played by hand.
 - **Not run:** the toggle has not been run on that build. Its addresses were located in that build's executable and checked against the original instructions, as for every toggle.
