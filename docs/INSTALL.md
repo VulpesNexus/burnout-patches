@@ -1,15 +1,18 @@
 # Installing the patches
 
-## PCSX2 2.x
+## PCSX2 2.6 or later
 
 1. Find your build's CRC: PCSX2 shows it in the game's *Properties > Summary*. The file name is `<serial>_<CRC>.pnach`; several Burnout 2 builds share the serial *SLUS-20497*, so match the CRC.
-2. Copy that file from `pnach/` into PCSX2's *patches* folder (*Settings > Folders* shows where it is).
-3. In the game's *Properties > Patches*, tick the toggles you want. They are grouped; in a group marked *(enable one)*, tick at most one.
-4. For a km/h speedometer dial, also install the textures (see *Km/h speedometer* below). The patch toggles alone don't change the dial.
+2. Copy that file from `pnach/` into PCSX2's *cheats* folder (*Settings > Folders* shows where it is).
+3. In the game's *Properties > Cheats*, tick *Enable Cheats* at the top, then tick the toggles you want. They are listed in folding groups, each with its description; in a group marked *(enable one)*, tick at most one, and don't use *Enable All*.
+4. Most toggles take effect as soon as you tick them, even during a race; some act from the next race, and a few, such as the save folder toggles, from the next boot. Unticking a toggle takes effect after a restart (*System > Reset*).
+5. For a km/h speedometer dial, also install the textures (see *Km/h speedometer* below). The toggles alone don't change the dial.
 
-If you used earlier Burnout 2 patch or cheat files, check PCSX2's *cheats* folder and the game's *Properties > Cheats* too. An old cheat that is still enabled applies alongside these toggles and can break the game.
+PCSX2 turns cheats off in RetroAchievements hardcore mode.
 
-If the Patches list shows toggles twice, or toggles from other builds, PCSX2 is showing every file for the serial. In a game's own Properties, the *All CRCs* box under the list has a third state, "use the global setting", which looks unticked but makes the list behave as if it were ticked. Click the box until it is plainly empty: once to tick it, once more to clear it. Only the list is affected; PCSX2 applies only the file whose CRC matches the game you run.
+Other cheat files for the same game appear in the same list. An old cheat that is still enabled applies alongside these toggles and can break the game.
+
+If the Cheats list shows toggles twice, or toggles from other builds, PCSX2 is showing every file for the serial. In a game's own Properties, the *All CRCs* box under the list has a third state, "use the global setting", which looks unticked but makes the list behave as if it were ticked. Click the box until it is plainly empty: once to tick it, once more to clear it. Only the list is affected; PCSX2 applies only the file whose CRC matches the game you run.
 
 Use only the file whose CRC matches your game. The addresses are exact for that build, and on any other build the writes land in unrelated code.
 
@@ -19,6 +22,16 @@ Use only the file whose CRC matches your game. The addresses are exact for that 
 2. In the game's *Properties > Patches*, tick the patches you want, before you boot the game. In a group marked *(enable one)*, tick at most one.
 3. Some patches put code where Dolphin's Gecko code handler lives; the header of the file says which. With those on, enable no Gecko codes for this game.
 
+## Km/h speedometer (Dolphin texture pack, Burnout 2)
+
+`GameCube/Burnout 2/textures/` holds km/h dial faces for the ten cars with an analog speedometer: one folder per disc, *GB4E51* (NTSC-U) and *GB4P51* (PAL), 16 images each. It is a separate download from the INIs and changes only the dial pictures.
+
+1. In Dolphin, *File > Open User Folder*, then open *Load/Textures/*. Copy the folder for your disc there, so the images end up in *Load/Textures/GB4E51/* (or *GB4P51*).
+2. In *Graphics > Advanced*, tick *Load Custom Textures*.
+3. In the game's *Properties > Patches*, tick *Speedometer > Km/h needle (for the km/h dial textures)*, or the needle still sweeps the mph scale. For the cars with a digital speedometer, tick *Speedometer > Km/h digital speedometers*.
+
+Remove the folder to go back to mph.
+
 ## Km/h speedometer (PCSX2 texture replacement)
 
 `PS2/Burnout 2/textures/` holds km/h faces for the ten cars with an analog speedometer (two pairs of cars share a dial, hence eight images). Each keeps that car's own tachometer. There is one copy per retail serial, since PCSX2 looks textures up by serial; the four retail builds share the same dials.
@@ -26,4 +39,15 @@ Use only the file whose CRC matches your game. The addresses are exact for that 
 1. Copy your build's serial folder (for example `textures/SLES-51044`) into PCSX2's *textures* folder (*Settings > Folders* shows where it is).
 2. In *Settings > Graphics > Texture Replacement*, enable *Load Textures*. This needs a hardware renderer.
 
-The dial then reads km/h in every race, whichever patch toggles are on; remove the folder to go back to mph. Enable *Speedometer > Km/h needle* with them, or the needle still sweeps the mph scale and reads about 5% high. For the cars with a digital speedometer, enable *Speedometer > Km/h digital speedometers*.
+The dial then reads km/h in every race, whichever toggles are on; remove the folder to go back to mph. Enable *Speedometer > Km/h needle* with them, or the needle still sweeps the mph scale and reads about 5% high. For the cars with a digital speedometer, enable *Speedometer > Km/h digital speedometers*.
+
+## Xbox (patcher kit, for xemu)
+
+`Xbox/Burnout 2/` holds a patcher kit and the toggle data; `Xbox/Burnout 1/` holds the toggle data for Burnout, used with the same kit. See the README in each folder. In short:
+
+1. You need your own dump of the game's disc image (Burnout 2: retail NTSC-U or PAL) and Python 3.
+2. The kit writes the toggles you pick into a copy of the image (`python -B patchiso.py "GAME.iso" "Toggle name" ...`); the original is never written. Run it with no toggle names to put the original executable back in the copy.
+3. Set xemu's audio before you play: HRTF off and real-time DSP on (*Settings > Audio*, or `[audio]` with `hrtf = false` and `use_dsp = true` in *xemu.toml*). With HRTF on, which is xemu's default, the race slows down and stalls.
+4. Boot the patched copy in xemu. After *Machine > Load Disc*, choose *Machine > Reset*.
+
+The Xbox toggles are edits to the game's *default.xbe*, since xemu has no cheat or patch engine.

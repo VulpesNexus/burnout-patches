@@ -4,9 +4,11 @@ Quality-of-life patches for the Burnout games. Every toggle is off by default; y
 
 ## Folders
 
-- `PS2/Burnout 1/pnach/` and `PS2/Burnout 2/pnach/`: PCSX2 patch files, one per build. These are the toggles.
+- `PS2/Burnout 1/pnach/` and `PS2/Burnout 2/pnach/`: PCSX2 cheat files, one per build, for PCSX2's *cheats* folder. These are the toggles.
 - `PS2/Burnout 2/textures/`: PCSX2 texture replacements for the km/h speedometer dials. A toggle that needs them says so in its description.
 - `GameCube/Burnout 1/ini/` and `GameCube/Burnout 2/ini/`: Dolphin game settings files with the toggles, as Dolphin patches.
+- `GameCube/Burnout 2/textures/`: Dolphin texture replacements for the km/h speedometer dials.
+- `Xbox/Burnout 2/`: a patcher kit and the toggle data for xemu. `Xbox/Burnout 1/`: the toggle data for Burnout, used with that kit.
 
 ## Builds
 
@@ -50,9 +52,16 @@ Quality-of-life patches for the Burnout games. Every toggle is off by default; y
 | NTSC-U | `GB4E51.ini` |
 | PAL | `GB4P51.ini` |
 
+### Xbox
+
+| Game | Builds | Data |
+|---|---|---|
+| Burnout | NTSC-U, PAL | `Xbox/Burnout 1/toggles.ntscu.json`, `toggles.pal.json` |
+| Burnout 2: Point of Impact | NTSC-U, PAL | `Xbox/Burnout 2/toggles.json` |
+
 ## More
 
-- [docs/INSTALL.md](docs/INSTALL.md): installing the files in PCSX2 and Dolphin, and the km/h speedometer dials.
+- [docs/INSTALL.md](docs/INSTALL.md): installing the files in PCSX2, Dolphin, and xemu, and the km/h speedometer dials.
 - [docs/TOGGLES.md](docs/TOGGLES.md): what the toggles do, and which builds have which.
 - [docs/EVIDENCE.md](docs/EVIDENCE.md): every toggle, and whether it has been seen working by hand, in scripted runs only, or not run on each build.
 
