@@ -644,9 +644,9 @@
   },
   {
    "id": "hud.kmh-readouts",
-   "label": "Speedometer\\Km/h digital speedometers",
+   "label": "Speedometer\\Digital speedometers in km/h",
    "group": "Speedometer",
-   "name": "Km/h digital speedometers",
+   "name": "Digital speedometers in km/h",
    "ps2_id": "hud.kmh-readouts",
    "confidence": "high",
    "exclusive": false,
@@ -811,9 +811,9 @@
   },
   {
    "id": "hud.kmh-needle",
-   "label": "Speedometer\\Km/h needle (for the km/h dial textures)",
+   "label": "Speedometer\\Needle for the km/h dial textures",
    "group": "Speedometer",
-   "name": "Km/h needle (for the km/h dial textures)",
+   "name": "Needle for the km/h dial textures",
    "ps2_id": "hud.kmh-needle",
    "confidence": "high",
    "exclusive": false,

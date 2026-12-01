@@ -658,7 +658,7 @@ author=Vixen420
 description=The game no longer starts its attract demos when the title screen or menus are left idle.
 patch=3,EE,0027C258,word,1000000F
 
-[Speedometer\Km/h digital speedometers]
+[Speedometer\Digital speedometers in km/h]
 author=Vixen420
 description=Digital speedometers show km/h instead of mph, with the unit reading KPH and three-digit speeds kept whole. The analog dials have their own toggle.
 patch=3,EE,00111160,word,8FA300D0
@@ -685,7 +685,7 @@ patch=3,EE,001DE210,word,3042FFFF
 patch=3,EE,001DE228,word,3042FFFF
 patch=3,EE,001DE230,word,3045FFFF
 
-[Speedometer\Km/h needle (for the km/h dial textures)]
+[Speedometer\Needle for the km/h dial textures]
 author=Vixen420
 description=REQUIRES A TEXTURE PATCH: install the km/h dial textures from the textures folder next to this file's folder first (see the README). Scales the analog speedometer needle to the 0-270 km/h dial of those textures. Without them the needle reads about 5% low on the mph dial.
 patch=3,EE,001DCA2C,word,3C024328

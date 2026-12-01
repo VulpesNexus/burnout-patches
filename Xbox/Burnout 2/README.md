@@ -4,7 +4,7 @@ A patcher kit and toggle data for the retail NTSC-U and PAL discs, for use in xe
 
 There are two ways to apply the same toggles:
 
-- **The app, Burnout xemu Toggles (BxT)**, for Windows, with no command line. Download *BurnoutXemuToggles-2026.12.01.2-windows-x64.zip* from the [bxt-2026.12.01.2 release](https://github.com/VulpesNexus/burnout-patches/releases/tag/bxt-2026.12.01.2), unzip it, and run *BurnoutXemuToggles.exe* inside the *BurnoutXemuToggles* folder (keep the folder whole). It carries its own copy of this folder's 104 toggles, so it needs neither Python nor the files below. Its tabs pick the disc image and the toggles, write them into *NAME.patched.iso* beside the image (the original is never written), check xemu's audio settings, start xemu, and clear profiles the game shows as "unusable". It knows Burnout 2 only; for Burnout, use the kit.
+- **The app, Burnout xemu Toggles (BxT)**, for Windows, with no command line. Download *BurnoutXemuToggles-2026.12.01.3-windows-x64.zip* from the [bxt-2026.12.01.3 release](https://github.com/VulpesNexus/burnout-patches/releases/tag/bxt-2026.12.01.3), unzip it, and run *BurnoutXemuToggles.exe* inside the *BurnoutXemuToggles* folder (keep the folder whole). It carries its own copy of this folder's 104 toggles, so it needs neither Python nor the files below. Its tabs pick the disc image and the toggles, write them into *NAME.patched.iso* beside the image (the original is never written), check xemu's audio settings, start xemu, and clear profiles the game shows as "unusable". It knows Burnout 2 only; for Burnout, use the kit.
 - **The kit** in this folder, with Python 3, described below.
 
 - `toggles.json`: the 104 toggles, each with its description and the bytes it changes.

@@ -4,11 +4,11 @@ Various patches for the pre-Paradise Burnout games, for PCSX2, Dolphin, and xemu
 
 ## Folders
 
-- *PS2/Burnout 1/pnach/* and *PS2/Burnout 2/pnach/*: PCSX2 cheat files, one per build, for PCSX2's *cheats* folder. These are the toggles.
-- *PS2/Burnout 2/textures/*: PCSX2 texture replacements for the km/h speedometer dials. A toggle that needs them says so in its description.
-- *GameCube/Burnout 1/ini/* and *GameCube/Burnout 2/ini/*: Dolphin game settings files with the toggles, as Dolphin patches.
-- *GameCube/Burnout 2/textures/*: Dolphin texture replacements for the km/h speedometer dials.
-- *Xbox/Burnout 2/*: a patcher kit and the toggle data for xemu. *Xbox/Burnout 1/*: the toggle data for Burnout, used with that kit. For Burnout 2 there is also Burnout xemu Toggles (BxT), a Windows app that applies the same toggles without Python, a download on the [bxt-2026.12.01.2 release](https://github.com/VulpesNexus/burnout-patches/releases/tag/bxt-2026.12.01.2).
+- `PS2/Burnout 1/pnach/` and `PS2/Burnout 2/pnach/`: PCSX2 cheat files, one per build, for PCSX2's *cheats* folder. These are the toggles.
+- `PS2/Burnout 2/textures/`: PCSX2 texture replacements for the km/h speedometer dials. A toggle that needs them says so in its description.
+- `GameCube/Burnout 1/ini/` and `GameCube/Burnout 2/ini/`: Dolphin game settings files with the toggles, as Dolphin patches.
+- `GameCube/Burnout 2/textures/`: Dolphin texture replacements for the km/h speedometer dials.
+- `Xbox/Burnout 2/`: a patcher kit and the toggle data for xemu. `Xbox/Burnout 1/`: the toggle data for Burnout, used with that kit. For Burnout 2, there is also Burnout xemu Toggles (BxT), a Windows app that applies the same toggles without Python, a download on the [bxt-2026.12.01.3 release](https://github.com/VulpesNexus/burnout-patches/releases/tag/bxt-2026.12.01.3).
 
 ## Builds
 

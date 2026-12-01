@@ -121,7 +121,7 @@ author=Vixen420
 description=The game no longer starts its attract demos when the title screen or menus are left idle.
 patch=3,EE,0027B93C,word,10000031
 
-[Speedometer\Km/h digital speedometers]
+[Speedometer\Digital speedometers in km/h]
 author=Vixen420
 description=Digital speedometers show km/h instead of mph, with the unit reading KPH and three-digit speeds kept whole. The analog dials have their own toggle.
 patch=3,EE,00111160,word,8FA300D0

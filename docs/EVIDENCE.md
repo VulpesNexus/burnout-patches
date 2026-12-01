@@ -24,8 +24,8 @@ Builds: NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 
 | Front end > Force metric distances (km) | Aug 31 NTSC-U | NTSC-U | the other 8 |  |
 | Front end > Play attract demos to the end |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL | the other 4 |  |
 | Front end > No attract demos when idle |  |  | all 11 | Not run: decoded from the code only |
-| Speedometer > Km/h digital speedometers | Aug 31 NTSC-U | NTSC-U, Korea, PAL, PAL reissue, Aug 31 PAL, Aug 5, July 29, July 27 | PAL demo | On Aug 5, July 29, and July 27, the *kph* label only |
-| Speedometer > Km/h needle (for the km/h dial textures) |  | NTSC-U | the other 8 |  |
+| Speedometer > Digital speedometers in km/h | Aug 31 NTSC-U | NTSC-U, Korea, PAL, PAL reissue, Aug 31 PAL, Aug 5, July 29, July 27 | PAL demo | On Aug 5, July 29, and July 27, the *kph* label only |
+| Speedometer > Needle for the km/h dial textures |  | NTSC-U | the other 8 |  |
 | HUD > Hide the HUD |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo |  |  |
 | HUD > Hide checkpoint, start and finish markers |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo |  |  |
 | HUD > Hide the chevrons and X signs at closed routes |  | NTSC-U | the other 10 |  |
@@ -158,8 +158,8 @@ Builds: NTSC-U (`GB4E51`) and PAL (`GB4P51`).
 | Front end > Force metric distances (km) |  | NTSC-U | PAL |  |
 | Front end > Play attract demos to the end |  | NTSC-U, PAL |  |  |
 | Front end > No attract demos when idle |  |  | all 2 | Not run: decoded from the code only |
-| Speedometer > Km/h digital speedometers |  | NTSC-U, PAL |  |  |
-| Speedometer > Km/h needle (for the km/h dial textures) |  | NTSC-U, PAL |  |  |
+| Speedometer > Digital speedometers in km/h |  | NTSC-U, PAL |  |  |
+| Speedometer > Needle for the km/h dial textures |  | NTSC-U, PAL |  |  |
 | HUD > Hide the HUD |  | NTSC-U, PAL |  |  |
 | HUD > Hide checkpoint, start and finish markers |  | NTSC-U | PAL |  |
 | HUD > Hide the chevrons and X signs at closed routes |  | NTSC-U, PAL |  |  |
@@ -269,8 +269,8 @@ Builds: NTSC-U and PAL. Every run was in xemu. The PAL runs used an NTSC console
 | Front end > Force metric distances (km) |  | NTSC-U, PAL |  |  |
 | Front end > Play attract demos to the end |  | NTSC-U, PAL |  |  |
 | Front end > No attract demos when idle |  |  | all 2 | Not run: decoded from the code only |
-| Speedometer > Km/h digital speedometers |  | NTSC-U, PAL |  |  |
-| Speedometer > Km/h needle (for the km/h dial textures) |  | NTSC-U | PAL |  |
+| Speedometer > Digital speedometers in km/h |  | NTSC-U, PAL |  |  |
+| Speedometer > Needle for the km/h dial textures |  | NTSC-U | PAL |  |
 | HUD > Hide the HUD |  | NTSC-U, PAL |  |  |
 | HUD > Hide checkpoint, start and finish markers |  | NTSC-U, PAL |  |  |
 | HUD > Hide the chevrons and X signs at closed routes |  | NTSC-U, PAL |  |  |

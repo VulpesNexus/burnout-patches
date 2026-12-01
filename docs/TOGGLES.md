@@ -40,7 +40,7 @@ The retail PS2 files (NTSC-U, PAL, and NTSC-J), and the GameCube and Xbox files,
 - Developer cameras: top-down, low top-down, and free camera, each replacing the bumper camera.
 - Progression: unlock everything and award every gold medal and trophy (persists into your save if you save while it is on).
 - Front end: skip the startup logos; skip the press-Start screen; metric distances; play the attract demos to the end instead of cutting back to the title after a few seconds; no attract demos when the title screen or menus are left idle. PAL also gets *Refresh rate*: always 50 Hz or always 60 Hz, which skips the 50/60 Hz prompt.
-- Speedometer: km/h digital speedometers; km/h needle, which requires the km/h dial textures (see [INSTALL.md](INSTALL.md)).
+- Speedometer: digital speedometers in km/h; needle for the km/h dial textures, which requires those textures (see [INSTALL.md](INSTALL.md)).
 - HUD: hide the HUD, the checkpoint/start/finish markers, the chevrons and X signs at closed routes, flaming text, rival position markers, a wrecked rival's position marker, and pursuit markers.
 - Audio: mute HUD cues; mute the countdown.
 - Vehicle lights: car headlights and tail lights forced on or off.
