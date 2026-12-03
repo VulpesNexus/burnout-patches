@@ -1,6 +1,6 @@
 # Test coverage
 
-Every toggle in the published files and where it has been seen working, as of December 1, 2026.
+Every toggle in the published files and where it has been seen working, as of December 2, 2026.
 
 An interactive table of the same, with every toggle on every build and console: [Patch coverage](https://claude.ai/artifact/TWCDYuCvuLsrQqribGiaNH). This page is the authoritative list.
 
@@ -23,7 +23,7 @@ Builds: NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 
 | Front end > Skip the press-Start screen | July 29, July 27 | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, PAL demo |  |  |
 | Front end > Force metric distances (km) | Aug 31 NTSC-U | NTSC-U | the other 8 |  |
 | Front end > Play attract demos to the end |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL | the other 4 |  |
-| Front end > No attract demos when idle |  |  | all 11 | Not run: decoded from the code only |
+| Front end > No attract demos when idle |  | NTSC-U | the other 10 | NTSC-U: controlled title and main-menu idle waits; normal input resumes navigation |
 | Speedometer > Digital speedometers in km/h | Aug 31 NTSC-U | NTSC-U, Korea, PAL, PAL reissue, Aug 31 PAL, Aug 5, July 29, July 27 | PAL demo | On Aug 5, July 29, and July 27, the *kph* label only |
 | Speedometer > Needle for the km/h dial textures |  | NTSC-U | the other 8 |  |
 | HUD > Hide the HUD |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo |  |  |
@@ -40,11 +40,11 @@ Builds: NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 
 | Visual > Stop police lights strobing | Aug 31 NTSC-U |  | the other 9 |  |
 | Visual > Remove motion blur |  | NTSC-U, PAL | the other 9 |  |
 | Visual > Remove the glow (bloom) |  | NTSC-U | the other 10 | No visible change found in the scenes run |
-| Visual > Remove street light glows |  |  | all 11 |  |
+| Visual > Remove street light glows |  | NTSC-U | the other 10 |  |
 | Gameplay > Disable the race timer | PAL demo | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27 |  | Changed after the hand test |
 | Gameplay > Hardcore: a wreck is final |  | NTSC-U, PAL, NTSC-J, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo | Korea, PAL reissue, Aug 31 NTSC-U | PAL in French, German, Italian, and Spanish; the music pause, added on November 28, was run on NTSC-U |
 | Gameplay > The game's AI drives your car |  | Aug 5, July 29, July 27, PAL demo | the other 7 |  |
-| Collisions > Takedowns (wreck opponents by impact) | Aug 31 NTSC-U, Aug 5, build not recorded | NTSC-U, NTSC-J, Aug 31 PAL, July 29, July 27, PAL demo | Korea, PAL, PAL reissue | Reworked on November 28 on every build but July 29 and July 27 (wrecks by wall, traffic, or squeeze); the rework was run on NTSC-U only. On the prototypes and the demo it now shows TAKEDOWN! |
+| Collisions > Takedowns | Aug 31 NTSC-U, Aug 5, build not recorded | NTSC-U, NTSC-J, Aug 31 PAL, July 29, July 27, PAL demo | Korea, PAL, PAL reissue | Reworked on November 28 on every build but July 29 and July 27 (wrecks by wall, traffic, or squeeze); the rework was run on NTSC-U only. On the prototypes and the demo it now shows TAKEDOWN! |
 | Collisions > Plow through light traffic | NTSC-U, Aug 31 NTSC-U, build not recorded | PAL, NTSC-J, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo | Korea, PAL reissue | Freeing the oldest wreck was added after the hand tests and run on NTSC-U. The release of loose panels, which stopped a jump of the player's car, was run on the prototypes; retail runs showed no jump either way, which cannot rule one out |
 | Collisions > Plow through light traffic also in Crash mode |  | NTSC-U | the other 9 |  |
 | Collisions > Opponents take the full hit | build not recorded | NTSC-U, NTSC-J, Aug 5, July 29, July 27, PAL demo | the other 5 | The outright wreck with Takedowns was added on November 28 and run on NTSC-U |
@@ -116,7 +116,7 @@ Builds: NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 
 | Traffic vehicle types > Also in Crash mode |  | NTSC-U, NTSC-J | the other 8 |  |
 | Truck trailers (enable one) > Every truck pulls a container |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL | the other 4 |  |
 | Truck trailers (enable one) > Some trucks run without a trailer |  | NTSC-U | the other 10 |  |
-| Truck trailers (enable one) > Trucks run without trailers |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL | the other 4 |  |
+| Truck trailers (enable one) > All trucks run without a trailer |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL | the other 4 |  |
 | Text > Fix typos, capitalization, and untranslated text |  | PAL | PAL reissue, Aug 31 PAL | One Italian and one German string seen |
 | Refresh rate (enable one) > Always 50 Hz (skips the prompt) |  | PAL, PAL reissue, Aug 31 PAL |  |  |
 | Refresh rate (enable one) > Always 60 Hz (skips the prompt) |  | PAL, PAL reissue, Aug 31 PAL |  |  |
@@ -157,7 +157,7 @@ Builds: NTSC-U (`GB4E51`) and PAL (`GB4P51`).
 | Front end > Skip the press-Start screen |  |  | all 2 |  |
 | Front end > Force metric distances (km) |  | NTSC-U | PAL |  |
 | Front end > Play attract demos to the end |  | NTSC-U, PAL |  |  |
-| Front end > No attract demos when idle |  |  | all 2 | Not run: decoded from the code only |
+| Front end > No attract demos when idle |  | NTSC-U | PAL | NTSC-U: controlled title and main-menu idle waits; normal input resumes navigation |
 | Speedometer > Digital speedometers in km/h |  | NTSC-U, PAL |  |  |
 | Speedometer > Needle for the km/h dial textures |  | NTSC-U, PAL |  |  |
 | HUD > Hide the HUD |  | NTSC-U, PAL |  |  |
@@ -177,7 +177,7 @@ Builds: NTSC-U (`GB4E51`) and PAL (`GB4P51`).
 | Gameplay > Disable the race timer |  | NTSC-U, PAL |  |  |
 | Gameplay > Hardcore: a wreck is final |  | NTSC-U, PAL |  | In English; the music pause, added on November 28, was run |
 | Gameplay > The game's AI drives your car |  | NTSC-U | PAL |  |
-| Collisions > Takedowns (wreck opponents by impact) | NTSC-U | PAL |  | Changed on November 28: a hit alone no longer wrecks, and the steering loss, traffic, and squeeze were added (all run, on NTSC-U with opponents placed by the test) |
+| Collisions > Takedowns | NTSC-U | PAL |  | Changed on November 28: a hit alone no longer wrecks, and the steering loss, traffic, and squeeze were added (all run, on NTSC-U with opponents placed by the test) |
 | Collisions > Plow through light traffic |  | NTSC-U, PAL |  | Runs in the debugger's code room, a simpler version than the PS2 one; the release of loose panels was run, the vanishing of wrecks after about 32 was not measured |
 | Collisions > Plow through light traffic also in Crash mode |  | NTSC-U, PAL |  |  |
 | Collisions > Opponents take the full hit |  | NTSC-U | PAL | With Takedowns, a strong hit wrecks outright (added November 28, run) |
@@ -250,7 +250,7 @@ Builds: NTSC-U (`GB4E51`) and PAL (`GB4P51`).
 | Traffic vehicle types > Keep every truck and trailer wheel | NTSC-U |  | PAL |  |
 | Truck trailers (enable one) > Every truck pulls a container |  | NTSC-U | PAL |  |
 | Truck trailers (enable one) > Some trucks run without a trailer |  | PAL | NTSC-U |  |
-| Truck trailers (enable one) > Trucks run without trailers |  | NTSC-U | PAL |  |
+| Truck trailers (enable one) > All trucks run without a trailer |  | NTSC-U | PAL |  |
 
 ## Burnout 2: Point of Impact (Xbox)
 
@@ -268,7 +268,7 @@ Builds: NTSC-U and PAL. Every run was in xemu. The PAL runs used an NTSC console
 | Front end > Skip the press-Start screen |  | NTSC-U | PAL |  |
 | Front end > Force metric distances (km) |  | NTSC-U, PAL |  |  |
 | Front end > Play attract demos to the end |  | NTSC-U, PAL |  |  |
-| Front end > No attract demos when idle |  |  | all 2 | Not run: decoded from the code only |
+| Front end > No attract demos when idle |  | NTSC-U | PAL | NTSC-U: controlled title and main-menu idle waits; normal input resumes navigation |
 | Speedometer > Digital speedometers in km/h |  | NTSC-U, PAL |  |  |
 | Speedometer > Needle for the km/h dial textures |  | NTSC-U | PAL |  |
 | HUD > Hide the HUD |  | NTSC-U, PAL |  |  |
@@ -288,7 +288,7 @@ Builds: NTSC-U and PAL. Every run was in xemu. The PAL runs used an NTSC console
 | Gameplay > Disable the race timer |  | NTSC-U | PAL |  |
 | Gameplay > Hardcore: a wreck is final |  | NTSC-U, PAL |  |  |
 | Gameplay > The game's AI drives your car |  | NTSC-U, PAL |  |  |
-| Collisions > Takedowns (wreck opponents by impact) |  | NTSC-U, PAL |  | Tested in xemu only, never on a console; the wall finish and the squeeze were not seen |
+| Collisions > Takedowns |  | NTSC-U, PAL |  | Tested in xemu only, never on a console; the wall finish and the squeeze were not seen |
 | Collisions > Plow through light traffic |  | NTSC-U, PAL |  | The panel release is built; the control had no stale panels, so it was not separated from stock. The Crash companion was not seen |
 | Collisions > Plow through light traffic also in Crash mode |  |  | all 2 |  |
 | Collisions > Opponents take the full hit |  | NTSC-U, PAL |  | Tested in xemu only, never on a console |
@@ -361,7 +361,7 @@ Builds: NTSC-U and PAL. Every run was in xemu. The PAL runs used an NTSC console
 | Traffic vehicle types > Keep every truck and trailer wheel |  |  | all 2 | Built; the counter saw no wheel drop, so the fix was not separated from stock |
 | Truck trailers (enable one) > Every truck pulls a container |  | NTSC-U, PAL |  |  |
 | Truck trailers (enable one) > Some trucks run without a trailer |  |  | all 2 |  |
-| Truck trailers (enable one) > Trucks run without trailers |  | PAL | NTSC-U |  |
+| Truck trailers (enable one) > All trucks run without a trailer |  | PAL | NTSC-U |  |
 
 ## Burnout (PS2)
 
@@ -403,9 +403,9 @@ Counted per toggle and build. Hand tests whose build was not noted are not count
 
 | Game | Toggle-build pairs | Played by hand | Scripted runs only | Not run |
 |---|---|---|---|---|
-| Burnout 2: Point of Impact (PS2) | 1147 | 24 | 250 | 873 |
-| Burnout 2: Point of Impact (GameCube) | 206 | 5 | 84 | 117 |
-| Burnout 2: Point of Impact (Xbox) | 208 | 0 | 106 | 102 |
+| Burnout 2: Point of Impact (PS2) | 1147 | 24 | 252 | 871 |
+| Burnout 2: Point of Impact (GameCube) | 206 | 5 | 85 | 116 |
+| Burnout 2: Point of Impact (Xbox) | 208 | 0 | 107 | 101 |
 | Burnout (PS2) | 23 | 0 | 23 | 0 |
 | Burnout (GameCube) | 8 | 0 | 8 | 0 |
 | Burnout (Xbox) | 8 | 0 | 8 | 0 |

@@ -8,7 +8,7 @@ Various patches for the pre-Paradise Burnout games, for PCSX2, Dolphin, and xemu
 - `PS2/Burnout 2/textures/`: PCSX2 texture replacements for the km/h speedometer dials. A toggle that needs them says so in its description.
 - `GameCube/Burnout 1/ini/` and `GameCube/Burnout 2/ini/`: Dolphin game settings files with the toggles, as Dolphin patches.
 - `GameCube/Burnout 2/textures/`: Dolphin texture replacements for the km/h speedometer dials.
-- `Xbox/Burnout 2/`: a patcher kit and the toggle data for xemu. `Xbox/Burnout 1/`: the toggle data for Burnout, used with that kit. For Burnout 2, there is also Burnout xemu Toggles (BxT), a Windows app that applies the same toggles without Python, a download on the [bxt-2026.12.01.3 release](https://github.com/VulpesNexus/burnout-patches/releases/tag/bxt-2026.12.01.3).
+- `Xbox/Burnout 2/`: a patcher kit and the toggle data for xemu. `Xbox/Burnout 1/`: the toggle data for Burnout, used with that kit. Burnout xemu Toggles (BxT) is a Windows app for both games, available on the [2026.12.03 release](https://github.com/VulpesNexus/burnout-patches/releases/tag/bxt-2026.12.03). See the [BxT guide](docs/BXT.md).
 
 ## Builds
 
@@ -67,3 +67,11 @@ Various patches for the pre-Paradise Burnout games, for PCSX2, Dolphin, and xemu
 - An interactive table of every toggle on every build and console, and whether each has been seen working: [Patch coverage](https://claude.ai/artifact/TWCDYuCvuLsrQqribGiaNH).
 
 Every address in the toggles was located in each build's executable and checked against the original instruction it replaces.
+
+## Other Burnout games
+
+For patches covering titles this repository does not currently support, see Nahelam’s [PS2 Game Mods](https://github.com/Nahelam/PS2-Game-Mods) for *Burnout 3: Takedown*, *Burnout Revenge*, and *Burnout Dominator*, and [Xbox Game Mods](https://github.com/Nahelam/Xbox-Game-Mods) for *Burnout 3: Takedown* on Xbox and *Burnout Revenge* on Xbox 360.
+
+## License
+
+The original patches, software, and documentation in this repository are available under the [MIT License](LICENSE). Third-party components retain their own licenses. The license does not cover the Burnout games or their assets.

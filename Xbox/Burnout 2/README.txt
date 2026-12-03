@@ -39,7 +39,7 @@ otherwise in %APPDATA%\xemu\xemu\):
 If the file already has an [audio] section, change the two lines in it
 instead of adding a second one.
 
-Takedowns (wreck opponents by impact) and Opponents take the full hit keep
+Takedowns and Opponents take the full hit keep
 their working tables in the executable's header page, past the header:
 tested in xemu, not checked on a real Xbox.
 

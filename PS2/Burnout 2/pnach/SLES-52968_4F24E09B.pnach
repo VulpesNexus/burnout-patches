@@ -2982,7 +2982,7 @@ author=Vixen420
 description=The game's own AI steers and drives your car, as it does after you cross the finish line, so you can sit back and watch a race. Your pad's steering and pedals do nothing while it is on.
 patch=3,EE,002412C4,word,00000000
 
-[Collisions\Takedowns (wreck opponents by impact)]
+[Collisions\Takedowns]
 author=Vixen420
 description=An opponent you hit hard is shunted: it loses its steering for two and a half seconds, and if it hits a wall or traffic in that time it is wrecked and counts as your takedown. Squeezing an opponent against a wall wrecks it too. A hit alone never wrecks an opponent; with Opponents take the full hit, a strong enough hit does, as a takedown. You must be the one striking: an opponent that rear-ends or side-swipes you is not shunted. An opponent you take down can no longer wreck you, even when you run into its wreck from behind, and a very hard hit you deliver does not wreck you. Off in Pursuit, where wrecking the suspect would end the chase.
 patch=3,EE,0010A310,word,3C020036
@@ -7420,7 +7420,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: Compact]
+[Traffic vehicle types (enable one)\Compact cars only]
 author=Vixen420
 description=Every road vehicle is the compact (eB2VEHICLE_COMPACT). Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,00010101
@@ -7498,7 +7498,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: Estate]
+[Traffic vehicle types (enable one)\Estate cars only]
 author=Vixen420
 description=Every road vehicle is the estate (eB2VEHICLE_ESTATE). Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,00020101
@@ -7576,7 +7576,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: Sports car]
+[Traffic vehicle types (enable one)\Sports cars only]
 author=Vixen420
 description=Every road vehicle is the sports car (eB2VEHICLE_LUXURY). Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,00030101
@@ -7654,7 +7654,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: People carrier]
+[Traffic vehicle types (enable one)\People carriers only]
 author=Vixen420
 description=Every road vehicle is the people carrier (eB2VEHICLE_PEOPLECARRIER). Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,00040101
@@ -7732,7 +7732,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: Pickup]
+[Traffic vehicle types (enable one)\Pickups only]
 author=Vixen420
 description=Every road vehicle is the pickup (eB2VEHICLE_PICKUP). Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,00050101
@@ -7810,7 +7810,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: SUV]
+[Traffic vehicle types (enable one)\SUVs only]
 author=Vixen420
 description=Every road vehicle is the suv (eB2VEHICLE_SUV). Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,00060101
@@ -7888,7 +7888,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: Utility van]
+[Traffic vehicle types (enable one)\Utility vans only]
 author=Vixen420
 description=Every road vehicle is the utility van (eB2VEHICLE_VAN_STANDARD). Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,00080103
@@ -7966,7 +7966,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: Soft-drinks van]
+[Traffic vehicle types (enable one)\Soft-drinks vans only]
 author=Vixen420
 description=Every road vehicle is the soft-drinks van (eB2VEHICLE_VAN_SOFTDRINKS). Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,00090103
@@ -8044,7 +8044,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: Town bus]
+[Traffic vehicle types (enable one)\Town buses only]
 author=Vixen420
 description=Every road vehicle is the town bus (eB2VEHICLE_BUS_TOWN). Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,000A0104
@@ -8122,7 +8122,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: Standard bus]
+[Traffic vehicle types (enable one)\Standard buses only]
 author=Vixen420
 description=Every road vehicle is the standard bus (eB2VEHICLE_BUS_STANDARD). Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,000B0104
@@ -8200,7 +8200,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: Airport bus]
+[Traffic vehicle types (enable one)\Airport buses only]
 author=Vixen420
 description=Every road vehicle is the airport bus (eB2VEHICLE_BUS_AIRPORT). Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,000C0104
@@ -8278,7 +8278,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: Truck cab 1]
+[Traffic vehicle types (enable one)\Truck cab 1 only]
 author=Vixen420
 description=Every road vehicle is a truck with cab 1 (eB2VEHICLE_CAB_1) and a random trailer. Each truck takes two traffic slots. Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,000D0105
@@ -8356,7 +8356,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: Truck cab 2]
+[Traffic vehicle types (enable one)\Truck cab 2 only]
 author=Vixen420
 description=Every road vehicle is a truck with cab 2 (eB2VEHICLE_CAB_2) and a random trailer. Each truck takes two traffic slots. Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,000E0105
@@ -8434,7 +8434,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: trucks with a cable-drum trailer]
+[Traffic vehicle types (enable one)\Trucks with a cable-drum trailer only]
 author=Vixen420
 description=Every road vehicle is a truck (random cab) pulling a cable-drum trailer (eB2VEHICLE_PAYLOAD_CABLE). Each truck takes two traffic slots. Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,0F000105
@@ -8512,7 +8512,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: trucks with a container trailer]
+[Traffic vehicle types (enable one)\Trucks with a container trailer only]
 author=Vixen420
 description=Every road vehicle is a truck (random cab) pulling a container trailer (eB2VEHICLE_PAYLOAD_CONTAINER). Each truck takes two traffic slots. Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,10000105
@@ -8590,7 +8590,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: trucks with a flatbed trailer]
+[Traffic vehicle types (enable one)\Trucks with a flatbed trailer only]
 author=Vixen420
 description=Every road vehicle is a truck (random cab) pulling a flatbed trailer (eB2VEHICLE_PAYLOAD_FLATBED). Each truck takes two traffic slots. Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,11000105
@@ -8668,7 +8668,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: trucks with a pipe trailer]
+[Traffic vehicle types (enable one)\Trucks with a pipe trailer only]
 author=Vixen420
 description=Every road vehicle is a truck (random cab) pulling a pipe trailer (eB2VEHICLE_PAYLOAD_PIPES). Each truck takes two traffic slots. Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,12000105
@@ -8746,7 +8746,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: trucks with a tanker trailer]
+[Traffic vehicle types (enable one)\Trucks with a tanker trailer only]
 author=Vixen420
 description=Every road vehicle is a truck (random cab) pulling a tanker trailer (eB2VEHICLE_PAYLOAD_TANKER). Each truck takes two traffic slots. Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,13000105
@@ -8824,7 +8824,7 @@ patch=3,EE,00118330,word,00000000
 patch=3,EE,0025BD44,word,0C046086
 patch=3,EE,0023E6E0,word,0C046086
 
-[Traffic vehicle types (enable one)\Only: trucks with a tarpaulin trailer]
+[Traffic vehicle types (enable one)\Trucks with a tarpaulin trailer only]
 author=Vixen420
 description=Every road vehicle is a truck (random cab) pulling a tarpaulin trailer (eB2VEHICLE_PAYLOAD_TARPAULIN). Each truck takes two traffic slots. Applies in races, Pursuit and the other modes; Crash mode keeps its own traffic. Trains, the monorail and the aircraft keep running.
 patch=3,EE,00118210,word,14000105
@@ -8941,7 +8941,7 @@ patch=3,EE,0011859C,word,080981A3
 patch=3,EE,001185A0,word,00000000
 patch=3,EE,001185A4,word,00000000
 
-[Truck trailers (enable one)\Trucks run without trailers]
+[Truck trailers (enable one)\All trucks run without a trailer]
 author=Vixen420
 description=Every truck drives without its trailer, just the cab. Works in every mode, Crash included, where a cab on its own is worth $20,000 before damage, less than a truck with its trailer. The traffic toggles that choose a trailer type override this one.
 patch=3,EE,0026057C,word,0804615E
