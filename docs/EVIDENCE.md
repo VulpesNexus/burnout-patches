@@ -1,6 +1,6 @@
 # Test coverage
 
-Every toggle in the published files and where it has been seen working, as of December 2, 2026.
+Every toggle in the published files and where it has been seen working, as of December 4, 2026.
 
 An interactive table of the same, with every toggle on every build and console: [Patch coverage](https://claude.ai/artifact/TWCDYuCvuLsrQqribGiaNH). This page is the authoritative list.
 
@@ -21,35 +21,35 @@ Builds: NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 
 | Progression > Unlock everything and award all medals | Aug 31 NTSC-U | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 PAL | Aug 5, July 29, July 27 | The medals and trophies were added after the hand test |
 | Front end > Skip the startup logos |  | NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27 | the other 6 |  |
 | Front end > Skip the press-Start screen | July 29, July 27 | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, PAL demo |  |  |
-| Front end > Force metric distances (km) | Aug 31 NTSC-U | NTSC-U | the other 8 |  |
+| Front end > Force metric distances (km) | Aug 31 NTSC-U | NTSC-U, Korea, PAL, PAL reissue, Aug 31 PAL | the other 4 |  |
 | Front end > Play attract demos to the end |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL | the other 4 |  |
 | Front end > No attract demos when idle |  | NTSC-U | the other 10 | NTSC-U: controlled title and main-menu idle waits; normal input resumes navigation |
 | Speedometer > Digital speedometers in km/h | Aug 31 NTSC-U | NTSC-U, Korea, PAL, PAL reissue, Aug 31 PAL, Aug 5, July 29, July 27 | PAL demo | On Aug 5, July 29, and July 27, the *kph* label only |
 | Speedometer > Needle for the km/h dial textures |  | NTSC-U | the other 8 |  |
 | HUD > Hide the HUD |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo |  |  |
-| HUD > Hide checkpoint, start and finish markers |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo |  |  |
+| HUD > Hide checkpoint, start, and finish markers |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo |  |  |
 | HUD > Hide the chevrons and X signs at closed routes |  | NTSC-U | the other 10 |  |
-| HUD > Hide flaming message text | Aug 31 NTSC-U |  | the other 10 |  |
+| HUD > Hide flaming message text | Aug 31 NTSC-U | NTSC-U, PAL, Aug 5, July 29 | the other 6 |  |
 | HUD > Hide rival position markers |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo |  |  |
 | HUD > Hide a wrecked rival's position marker | build not recorded | NTSC-U | the other 10 |  |
-| HUD > Hide pursuit markers | Aug 31 NTSC-U |  | the other 9 |  |
+| HUD > Hide pursuit markers | Aug 31 NTSC-U | NTSC-U, Korea, PAL, PAL reissue, Aug 31 PAL | the other 4 |  |
 | Audio > Mute HUD sound cues | Aug 31 NTSC-U |  | the other 10 | The Pursuit health chime was added after the hand test |
 | Audio > Mute the race countdown and timer voice | Aug 31 NTSC-U | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 PAL | the other 4 |  |
 | Vehicle lights (enable one) > Always on |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, July 29, July 27 | Aug 5, PAL demo |  |
 | Vehicle lights (enable one) > Always off |  | NTSC-U | the other 10 |  |
-| Visual > Stop police lights strobing | Aug 31 NTSC-U |  | the other 9 |  |
-| Visual > Remove motion blur |  | NTSC-U, PAL | the other 9 |  |
-| Visual > Remove the glow (bloom) |  | NTSC-U | the other 10 | No visible change found in the scenes run |
+| Visual > Stop police lights strobing | Aug 31 NTSC-U | NTSC-U, Korea, PAL, PAL reissue, Aug 31 PAL | the other 4 |  |
+| Visual > Remove motion blur |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo |  |  |
+| Visual > Remove the glow (bloom) |  | NTSC-U, Korea, PAL, PAL reissue, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo | NTSC-J |  |
 | Visual > Remove street light glows |  | NTSC-U | the other 10 |  |
 | Gameplay > Disable the race timer | PAL demo | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27 |  | Changed after the hand test |
-| Gameplay > Hardcore: a wreck is final |  | NTSC-U, PAL, NTSC-J, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo | Korea, PAL reissue, Aug 31 NTSC-U | PAL in French, German, Italian, and Spanish; the music pause, added on November 28, was run on NTSC-U |
+| Gameplay > Hardcore: a wreck is final |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo |  | PAL in French, German, Italian, and Spanish; the music pause, added on November 28, was run on NTSC-U |
 | Gameplay > The game's AI drives your car |  | Aug 5, July 29, July 27, PAL demo | the other 7 |  |
-| Collisions > Takedowns | Aug 31 NTSC-U, Aug 5, build not recorded | NTSC-U, NTSC-J, Aug 31 PAL, July 29, July 27, PAL demo | Korea, PAL, PAL reissue | Reworked on November 28 on every build but July 29 and July 27 (wrecks by wall, traffic, or squeeze); the rework was run on NTSC-U only. On the prototypes and the demo it now shows TAKEDOWN! |
+| Collisions > Takedowns | Aug 31 NTSC-U, Aug 5, build not recorded | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 PAL, July 29, July 27, PAL demo |  | Reworked on November 28 on every build but July 29 and July 27 (wrecks by wall, traffic, or squeeze). On the prototypes and the demo it now shows TAKEDOWN! |
 | Collisions > Plow through light traffic | NTSC-U, Aug 31 NTSC-U, build not recorded | PAL, NTSC-J, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo | Korea, PAL reissue | Freeing the oldest wreck was added after the hand tests and run on NTSC-U. The release of loose panels, which stopped a jump of the player's car, was run on the prototypes; retail runs showed no jump either way, which cannot rule one out |
-| Collisions > Plow through light traffic also in Crash mode |  | NTSC-U | the other 9 |  |
-| Collisions > Opponents take the full hit | build not recorded | NTSC-U, NTSC-J, Aug 5, July 29, July 27, PAL demo | the other 5 | The outright wreck with Takedowns was added on November 28 and run on NTSC-U |
+| Collisions > Plow through light traffic also in Crash mode |  | NTSC-U, Korea, PAL, PAL reissue, Aug 31 NTSC-U, Aug 31 PAL | the other 4 |  |
+| Collisions > Opponents take the full hit | build not recorded | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo |  | The outright wreck with Takedowns was added on November 28 and run on NTSC-U |
 | Collisions > Opponents do not swerve away from you |  |  | all 11 |  |
-| Collisions > Boost rewards: TAKEDOWN! and MAD LAD | build not recorded | NTSC-U, NTSC-J, Aug 5, July 29, July 27, PAL demo | the other 5 |  |
+| Collisions > Boost rewards: TAKEDOWN! and MAD LAD | build not recorded | NTSC-U, Korea, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo | PAL |  |
 | Collisions > Traffic contacts do not spin you out |  |  | all 11 | How it feels was not measured |
 | Collisions > Opponents recover from spins |  | NTSC-U, PAL | the other 9 | How it feels was not measured; the forced-spin test failed |
 | Collisions > Drive through chevron and X walls |  | NTSC-U | the other 10 |  |
@@ -80,7 +80,7 @@ Builds: NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 
 | Opponents > Opponents drive cars of any class |  | July 29 | the other 10 |  |
 | Opponents > Opponents may drive cars you have not unlocked |  |  | all 10 |  |
 | Opponents > Opponents drive your car |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo |  |  |
-| Debug > AI rival debug overlay |  | Korea, PAL, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo | NTSC-U, PAL reissue |  |
+| Debug > AI rival debug overlay |  | Korea, PAL, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo | NTSC-U, PAL reissue |  |
 | Weather (enable one) > Every race in its wet or alternate conditions |  |  | all 11 |  |
 | Weather (enable one) > Always dry |  |  | all 11 |  |
 | Weather (enable one) > Rain on every track |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo |  |  |
@@ -94,26 +94,27 @@ Builds: NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 
 | Traffic vehicle types (enable one) > Trucks only |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL | the other 4 |  |
 | Traffic vehicle types (enable one) > Buses and trucks only |  |  | all 11 |  |
 | Traffic vehicle types (enable one) > Every type on every road |  | NTSC-U | the other 10 |  |
-| Traffic vehicle types (enable one) > Only: Compact |  |  | all 11 |  |
-| Traffic vehicle types (enable one) > Only: Estate |  |  | all 11 |  |
-| Traffic vehicle types (enable one) > Only: Sports car |  |  | all 11 |  |
-| Traffic vehicle types (enable one) > Only: People carrier |  |  | all 11 |  |
-| Traffic vehicle types (enable one) > Only: Pickup |  |  | all 11 |  |
-| Traffic vehicle types (enable one) > Only: SUV |  |  | all 11 |  |
-| Traffic vehicle types (enable one) > Only: Utility van |  |  | all 11 |  |
-| Traffic vehicle types (enable one) > Only: Soft-drinks van |  |  | all 11 |  |
-| Traffic vehicle types (enable one) > Only: Town bus |  |  | all 11 |  |
-| Traffic vehicle types (enable one) > Only: Standard bus |  |  | all 11 |  |
-| Traffic vehicle types (enable one) > Only: Airport bus |  | NTSC-U | the other 10 |  |
-| Traffic vehicle types (enable one) > Only: Truck cab 1 |  |  | all 11 |  |
-| Traffic vehicle types (enable one) > Only: Truck cab 2 |  |  | all 11 |  |
-| Traffic vehicle types (enable one) > Only: trucks with a cable-drum trailer |  |  | all 11 |  |
-| Traffic vehicle types (enable one) > Only: trucks with a container trailer |  |  | all 11 |  |
-| Traffic vehicle types (enable one) > Only: trucks with a flatbed trailer |  |  | all 11 |  |
-| Traffic vehicle types (enable one) > Only: trucks with a pipe trailer |  |  | all 11 |  |
-| Traffic vehicle types (enable one) > Only: trucks with a tanker trailer |  |  | all 11 |  |
-| Traffic vehicle types (enable one) > Only: trucks with a tarpaulin trailer |  |  | all 11 |  |
-| Traffic vehicle types > Also in Crash mode |  | NTSC-U, NTSC-J | the other 8 |  |
+| Traffic vehicle types (enable one) > Compact cars only |  |  | all 11 |  |
+| Traffic vehicle types (enable one) > Estate cars only |  |  | all 11 |  |
+| Traffic vehicle types (enable one) > Sports cars only |  |  | all 11 |  |
+| Traffic vehicle types (enable one) > People carriers only |  |  | all 11 |  |
+| Traffic vehicle types (enable one) > Pickups only |  |  | all 11 |  |
+| Traffic vehicle types (enable one) > SUVs only |  |  | all 11 |  |
+| Traffic vehicle types (enable one) > Utility vans only |  |  | all 11 |  |
+| Traffic vehicle types (enable one) > Soft-drinks vans only |  |  | all 11 |  |
+| Traffic vehicle types (enable one) > Town buses only |  |  | all 11 |  |
+| Traffic vehicle types (enable one) > Standard buses only |  |  | all 11 |  |
+| Traffic vehicle types (enable one) > Airport buses only |  | NTSC-U | the other 10 |  |
+| Traffic vehicle types (enable one) > Truck cab 1 only |  |  | all 11 |  |
+| Traffic vehicle types (enable one) > Truck cab 2 only |  |  | all 11 |  |
+| Traffic vehicle types (enable one) > Trucks with a cable-drum trailer only |  |  | all 11 |  |
+| Traffic vehicle types (enable one) > Trucks with a container trailer only |  |  | all 11 |  |
+| Traffic vehicle types (enable one) > Trucks with a flatbed trailer only |  |  | all 11 |  |
+| Traffic vehicle types (enable one) > Trucks with a pipe trailer only |  |  | all 11 |  |
+| Traffic vehicle types (enable one) > Trucks with a tanker trailer only |  |  | all 11 |  |
+| Traffic vehicle types (enable one) > Trucks with a tarpaulin trailer only |  |  | all 11 |  |
+| Traffic vehicle types > Also in Crash mode |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL | Aug 5, July 29, July 27 |  |
+| Traffic vehicle types > Keep every truck and trailer wheel |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo |  |  |
 | Truck trailers (enable one) > Every truck pulls a container |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL | the other 4 |  |
 | Truck trailers (enable one) > Some trucks run without a trailer |  | NTSC-U | the other 10 |  |
 | Truck trailers (enable one) > All trucks run without a trailer |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL | the other 4 |  |
@@ -156,12 +157,12 @@ Builds: NTSC-U (`GB4E51`) and PAL (`GB4P51`).
 | Front end > Skip the startup logos |  | NTSC-U | PAL |  |
 | Front end > Skip the press-Start screen |  |  | all 2 |  |
 | Front end > Force metric distances (km) |  | NTSC-U | PAL |  |
-| Front end > Play attract demos to the end |  | NTSC-U, PAL |  |  |
+| Front end > Attract demos replay their finish |  | NTSC-U, PAL |  |  |
 | Front end > No attract demos when idle |  | NTSC-U | PAL | NTSC-U: controlled title and main-menu idle waits; normal input resumes navigation |
 | Speedometer > Digital speedometers in km/h |  | NTSC-U, PAL |  |  |
 | Speedometer > Needle for the km/h dial textures |  | NTSC-U, PAL |  |  |
 | HUD > Hide the HUD |  | NTSC-U, PAL |  |  |
-| HUD > Hide checkpoint, start and finish markers |  | NTSC-U | PAL |  |
+| HUD > Hide checkpoint, start, and finish markers |  | NTSC-U | PAL |  |
 | HUD > Hide the chevrons and X signs at closed routes |  | NTSC-U, PAL |  |  |
 | HUD > Hide flaming message text |  |  | all 2 |  |
 | HUD > Hide rival position markers |  |  | all 2 |  |
@@ -173,12 +174,12 @@ Builds: NTSC-U (`GB4E51`) and PAL (`GB4P51`).
 | Vehicle lights (enable one) > Always off |  |  | all 2 |  |
 | Visual > Stop police lights strobing |  |  | all 2 |  |
 | Visual > Remove motion blur |  | NTSC-U, PAL |  |  |
-| Visual > Remove street light glows |  |  | all 2 |  |
+| Visual > Remove street light glows |  | NTSC-U, PAL |  |  |
 | Gameplay > Disable the race timer |  | NTSC-U, PAL |  |  |
 | Gameplay > Hardcore: a wreck is final |  | NTSC-U, PAL |  | In English; the music pause, added on November 28, was run |
 | Gameplay > The game's AI drives your car |  | NTSC-U | PAL |  |
 | Collisions > Takedowns | NTSC-U | PAL |  | Changed on November 28: a hit alone no longer wrecks, and the steering loss, traffic, and squeeze were added (all run, on NTSC-U with opponents placed by the test) |
-| Collisions > Plow through light traffic |  | NTSC-U, PAL |  | Runs in the debugger's code room, a simpler version than the PS2 one; the release of loose panels was run, the vanishing of wrecks after about 32 was not measured |
+| Collisions > Plow through light traffic |  | NTSC-U, PAL |  | Runs in the debugger's code room, a simpler version than the PS2 one; the release of loose panels was run, and no wreck vanished in 22 plows on NTSC-U and 23 on PAL |
 | Collisions > Plow through light traffic also in Crash mode |  | NTSC-U, PAL |  |  |
 | Collisions > Opponents take the full hit |  | NTSC-U | PAL | With Takedowns, a strong hit wrecks outright (added November 28, run) |
 | Collisions > Opponents do not swerve away from you | NTSC-U |  | PAL |  |
@@ -227,25 +228,25 @@ Builds: NTSC-U (`GB4E51`) and PAL (`GB4P51`).
 | Traffic vehicle types (enable one) > Trucks only |  | NTSC-U, PAL |  |  |
 | Traffic vehicle types (enable one) > Buses and trucks only |  | NTSC-U | PAL |  |
 | Traffic vehicle types (enable one) > Every type on every road |  | NTSC-U | PAL |  |
-| Traffic vehicle types (enable one) > Only: Compact |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Estate |  | NTSC-U | PAL |  |
-| Traffic vehicle types (enable one) > Only: Sports car |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: People carrier |  | NTSC-U | PAL |  |
-| Traffic vehicle types (enable one) > Only: Pickup |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: SUV |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Utility van |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Soft-drinks van |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Town bus |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Standard bus |  | NTSC-U | PAL |  |
-| Traffic vehicle types (enable one) > Only: Airport bus |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Truck cab 1 |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Truck cab 2 |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: trucks with a cable-drum trailer |  | NTSC-U | PAL |  |
-| Traffic vehicle types (enable one) > Only: trucks with a container trailer |  | NTSC-U, PAL |  |  |
-| Traffic vehicle types (enable one) > Only: trucks with a flatbed trailer |  | NTSC-U | PAL |  |
-| Traffic vehicle types (enable one) > Only: trucks with a pipe trailer |  | NTSC-U | PAL |  |
-| Traffic vehicle types (enable one) > Only: trucks with a tanker trailer |  | NTSC-U, PAL |  |  |
-| Traffic vehicle types (enable one) > Only: trucks with a tarpaulin trailer |  | NTSC-U | PAL |  |
+| Traffic vehicle types (enable one) > Compact cars only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Estate cars only |  | NTSC-U | PAL |  |
+| Traffic vehicle types (enable one) > Sports cars only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > People carriers only |  | NTSC-U | PAL |  |
+| Traffic vehicle types (enable one) > Pickups only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > SUVs only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Utility vans only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Soft-drinks vans only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Town buses only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Standard buses only |  | NTSC-U | PAL |  |
+| Traffic vehicle types (enable one) > Airport buses only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Truck cab 1 only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Truck cab 2 only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Trucks with a cable-drum trailer only |  | NTSC-U | PAL |  |
+| Traffic vehicle types (enable one) > Trucks with a container trailer only |  | NTSC-U, PAL |  |  |
+| Traffic vehicle types (enable one) > Trucks with a flatbed trailer only |  | NTSC-U | PAL |  |
+| Traffic vehicle types (enable one) > Trucks with a pipe trailer only |  | NTSC-U | PAL |  |
+| Traffic vehicle types (enable one) > Trucks with a tanker trailer only |  | NTSC-U, PAL |  |  |
+| Traffic vehicle types (enable one) > Trucks with a tarpaulin trailer only |  | NTSC-U | PAL |  |
 | Traffic vehicle types > Also in Crash mode |  | NTSC-U | PAL |  |
 | Traffic vehicle types > Keep every truck and trailer wheel | NTSC-U |  | PAL |  |
 | Truck trailers (enable one) > Every truck pulls a container |  | NTSC-U | PAL |  |
@@ -268,9 +269,9 @@ Builds: NTSC-U and PAL. Every run was in xemu. The PAL runs used an NTSC console
 | Front end > Skip the press-Start screen |  | NTSC-U | PAL |  |
 | Front end > Force metric distances (km) |  | NTSC-U, PAL |  |  |
 | Front end > Play attract demos to the end |  | NTSC-U, PAL |  |  |
-| Front end > No attract demos when idle |  | NTSC-U | PAL | NTSC-U: controlled title and main-menu idle waits; normal input resumes navigation |
+| Front end > No attract demos when idle |  | NTSC-U, PAL |  | NTSC-U: controlled title and main-menu idle waits; normal input resumes navigation |
 | Speedometer > Digital speedometers in km/h |  | NTSC-U, PAL |  |  |
-| Speedometer > Needle for the km/h dial textures |  | NTSC-U | PAL |  |
+| Speedometer > Needle for the km/h dial textures |  | NTSC-U, PAL |  |  |
 | HUD > Hide the HUD |  | NTSC-U, PAL |  |  |
 | HUD > Hide checkpoint, start and finish markers |  | NTSC-U, PAL |  |  |
 | HUD > Hide the chevrons and X signs at closed routes |  | NTSC-U, PAL |  |  |
@@ -284,16 +285,16 @@ Builds: NTSC-U and PAL. Every run was in xemu. The PAL runs used an NTSC console
 | Vehicle lights (enable one) > Always off |  |  | all 2 |  |
 | Visual > Stop police lights strobing |  | NTSC-U, PAL |  |  |
 | Visual > Remove motion blur |  | NTSC-U, PAL |  |  |
-| Visual > Remove street light glows |  |  | all 2 | Read back only |
+| Visual > Remove street light glows |  | NTSC-U | PAL |  |
 | Gameplay > Disable the race timer |  | NTSC-U | PAL |  |
 | Gameplay > Hardcore: a wreck is final |  | NTSC-U, PAL |  |  |
 | Gameplay > The game's AI drives your car |  | NTSC-U, PAL |  |  |
-| Collisions > Takedowns |  | NTSC-U, PAL |  | Tested in xemu only, never on a console; the wall finish and the squeeze were not seen |
-| Collisions > Plow through light traffic |  | NTSC-U, PAL |  | The panel release is built; the control had no stale panels, so it was not separated from stock. The Crash companion was not seen |
-| Collisions > Plow through light traffic also in Crash mode |  |  | all 2 |  |
+| Collisions > Takedowns |  | NTSC-U, PAL |  | Tested in xemu only, never on a console |
+| Collisions > Plow through light traffic |  | NTSC-U, PAL |  | The panel release is built; the control had no stale panels, so it was not separated from stock |
+| Collisions > Plow through light traffic also in Crash mode |  | NTSC-U | PAL |  |
 | Collisions > Opponents take the full hit |  | NTSC-U, PAL |  | Tested in xemu only, never on a console |
 | Collisions > Opponents do not swerve away from you |  | NTSC-U, PAL |  |  |
-| Collisions > Boost rewards: TAKEDOWN! and MAD LAD |  | NTSC-U, PAL |  | MAD LAD seen; TAKEDOWN! was not |
+| Collisions > Boost rewards: TAKEDOWN! and MAD LAD |  | NTSC-U, PAL |  |  |
 | Collisions > Traffic contacts do not spin you out |  |  | all 2 |  |
 | Collisions > Opponents recover from spins |  |  | all 2 |  |
 | Collisions > Drive through chevron and X walls |  |  | all 2 |  |
@@ -338,27 +339,27 @@ Builds: NTSC-U and PAL. Every run was in xemu. The PAL runs used an NTSC console
 | Traffic vehicle types (enable one) > Trucks only |  | NTSC-U, PAL |  |  |
 | Traffic vehicle types (enable one) > Buses and trucks only |  | PAL | NTSC-U |  |
 | Traffic vehicle types (enable one) > Every type on every road |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Compact |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Estate |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Sports car |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: People carrier |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Pickup |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: SUV |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Utility van |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Soft-drinks van |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Town bus |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Standard bus |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Airport bus |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Truck cab 1 |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: Truck cab 2 |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: trucks with a cable-drum trailer |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: trucks with a container trailer |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: trucks with a flatbed trailer |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: trucks with a pipe trailer |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: trucks with a tanker trailer |  | PAL | NTSC-U |  |
-| Traffic vehicle types (enable one) > Only: trucks with a tarpaulin trailer |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Compact cars only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Estate cars only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Sports cars only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > People carriers only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Pickups only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > SUVs only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Utility vans only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Soft-drinks vans only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Town buses only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Standard buses only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Airport buses only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Truck cab 1 only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Truck cab 2 only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Trucks with a cable-drum trailer only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Trucks with a container trailer only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Trucks with a flatbed trailer only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Trucks with a pipe trailer only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Trucks with a tanker trailer only |  | PAL | NTSC-U |  |
+| Traffic vehicle types (enable one) > Trucks with a tarpaulin trailer only |  | PAL | NTSC-U |  |
 | Traffic vehicle types > Also in Crash mode |  | NTSC-U, PAL |  |  |
-| Traffic vehicle types > Keep every truck and trailer wheel |  |  | all 2 | Built; the counter saw no wheel drop, so the fix was not separated from stock |
+| Traffic vehicle types > Keep every truck and trailer wheel |  | NTSC-U | PAL | Seen by a counter of dropped wheels, not on screen |
 | Truck trailers (enable one) > Every truck pulls a container |  | NTSC-U, PAL |  |  |
 | Truck trailers (enable one) > Some trucks run without a trailer |  |  | all 2 |  |
 | Truck trailers (enable one) > All trucks run without a trailer |  | PAL | NTSC-U |  |
@@ -403,9 +404,9 @@ Counted per toggle and build. Hand tests whose build was not noted are not count
 
 | Game | Toggle-build pairs | Played by hand | Scripted runs only | Not run |
 |---|---|---|---|---|
-| Burnout 2: Point of Impact (PS2) | 1147 | 24 | 252 | 871 |
-| Burnout 2: Point of Impact (GameCube) | 206 | 5 | 85 | 116 |
-| Burnout 2: Point of Impact (Xbox) | 208 | 0 | 107 | 101 |
+| Burnout 2: Point of Impact (PS2) | 1159 | 24 | 325 | 810 |
+| Burnout 2: Point of Impact (GameCube) | 206 | 5 | 87 | 114 |
+| Burnout 2: Point of Impact (Xbox) | 208 | 0 | 112 | 96 |
 | Burnout (PS2) | 23 | 0 | 23 | 0 |
 | Burnout (GameCube) | 8 | 0 | 8 | 0 |
 | Burnout (Xbox) | 8 | 0 | 8 | 0 |
