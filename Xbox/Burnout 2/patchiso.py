@@ -42,7 +42,7 @@ def names_from(path):
     return out
 
 
-def patch(iso, out, names, data=None, say=print, copy=None):
+def patch(iso, out, names, data=None, say=print, copy=None, existing_only=False):
     """Write `names` into `out`'s default.xbe, from `iso`'s. Returns an exit code.
 
     `copy(src, dst)` makes the first copy of the image (default shutil.copyfile); the
@@ -73,6 +73,9 @@ def patch(iso, out, names, data=None, say=print, copy=None):
         else:
             new = src
         if not out.exists():
+            if existing_only:
+                say('refused: the patched copy disappeared; nothing was restored or recreated')
+                return 2
             say('copying the image to %s (once; later runs reuse it)' % out.name)
             part = out.with_name(out.name + '.part')
             try:

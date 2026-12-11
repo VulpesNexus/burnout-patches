@@ -259,21 +259,21 @@ Builds: NTSC-U and PAL. Every run was in xemu. The PAL runs used an NTSC console
 
 | Toggle | Played by hand | Seen in scripted runs only | Not run | Notes |
 |---|---|---|---|---|
-| Fixes > Skip the disc check (for xemu) |  | PAL | NTSC-U |  |
-| Text > Fix typos and capitalization |  |  | all 2 |  |
+| Fixes > Skip the disc check (for xemu) | PAL |  | NTSC-U |  |
+| Text > Fix typos and capitalization | PAL |  | NTSC-U |  |
 | Developer cameras (enable one) > Top-down (replaces bumper camera) |  | NTSC-U, PAL |  |  |
 | Developer cameras (enable one) > Low top-down (replaces bumper camera) |  | NTSC-U, PAL |  |  |
 | Developer cameras (enable one) > Free camera (replaces bumper camera) |  | NTSC-U, PAL |  |  |
-| Progression > Unlock everything and award all medals |  | NTSC-U, PAL |  |  |
-| Front end > Skip the startup logos |  | NTSC-U | PAL |  |
-| Front end > Skip the press-Start screen |  | NTSC-U | PAL |  |
-| Front end > Force metric distances (km) |  | NTSC-U, PAL |  |  |
-| Front end > Play attract demos to the end |  | NTSC-U, PAL |  |  |
-| Front end > No attract demos when idle |  | NTSC-U, PAL |  | NTSC-U: controlled title and main-menu idle waits; normal input resumes navigation |
-| Speedometer > Digital speedometers in km/h |  | NTSC-U, PAL |  |  |
-| Speedometer > Needle for the km/h dial textures |  | NTSC-U, PAL |  |  |
+| Progression > Unlock everything and award all medals | PAL | NTSC-U |  |  |
+| Front end > Skip the startup logos | PAL | NTSC-U |  |  |
+| Front end > Skip the press-Start screen | PAL | NTSC-U |  |  |
+| Front end > Force metric distances (km) | PAL | NTSC-U |  |  |
+| Front end > Play attract demos to the end | PAL | NTSC-U |  |  |
+| Front end > No attract demos when idle | PAL | NTSC-U |  | NTSC-U: controlled title and main-menu idle waits; normal input resumes navigation |
+| Speedometer > Digital speedometers in km/h | PAL | NTSC-U |  |  |
+| Speedometer > Needle for the km/h dial textures | PAL | NTSC-U |  |  |
 | HUD > Hide the HUD |  | NTSC-U, PAL |  |  |
-| HUD > Hide checkpoint, start and finish markers |  | NTSC-U, PAL |  |  |
+| HUD > Hide checkpoint, start, and finish markers |  | NTSC-U, PAL |  |  |
 | HUD > Hide the chevrons and X signs at closed routes |  | NTSC-U, PAL |  |  |
 | HUD > Hide flaming message text |  | NTSC-U | PAL |  |
 | HUD > Hide rival position markers |  | NTSC-U, PAL |  |  |
@@ -287,19 +287,19 @@ Builds: NTSC-U and PAL. Every run was in xemu. The PAL runs used an NTSC console
 | Visual > Remove motion blur |  | NTSC-U, PAL |  |  |
 | Visual > Remove street light glows |  | NTSC-U | PAL |  |
 | Gameplay > Disable the race timer |  | NTSC-U | PAL |  |
-| Gameplay > Hardcore: a wreck is final |  | NTSC-U, PAL |  |  |
+| Gameplay > Hardcore: a wreck is final |  | NTSC-U, PAL |  | Run with a build that differs from the published one only in one byte of the Italian results text |
 | Gameplay > The game's AI drives your car |  | NTSC-U, PAL |  |  |
-| Collisions > Takedowns |  | NTSC-U, PAL |  | Tested in xemu only, never on a console |
-| Collisions > Plow through light traffic |  | NTSC-U, PAL |  | The panel release is built; the control had no stale panels, so it was not separated from stock |
-| Collisions > Plow through light traffic also in Crash mode |  | NTSC-U | PAL |  |
-| Collisions > Opponents take the full hit |  | NTSC-U, PAL |  | Tested in xemu only, never on a console |
-| Collisions > Opponents do not swerve away from you |  | NTSC-U, PAL |  |  |
-| Collisions > Boost rewards: TAKEDOWN! and MAD LAD |  | NTSC-U, PAL |  |  |
-| Collisions > Traffic contacts do not spin you out |  |  | all 2 |  |
-| Collisions > Opponents recover from spins |  |  | all 2 |  |
+| Collisions > Takedowns | PAL | NTSC-U |  | Tested in xemu only, never on a console |
+| Collisions > Traffic checking: hit light traffic out of your way |  | NTSC-U, PAL |  | Counted: runs of the published build (with the wreck push, December 4); runs of earlier builds are not counted |
+| Collisions > Traffic checking also in Crash mode | PAL | NTSC-U |  |  |
+| Collisions > Opponents take the full hit | PAL | NTSC-U |  | Tested in xemu only, never on a console |
+| Collisions > Opponents do not swerve away from you | PAL | NTSC-U |  |  |
+| Collisions > Boost rewards: TAKEDOWN! and CHECK |  |  | all 2 | Not run as published: CHECK and the score part have static tests only. The TAKEDOWN! half and the award line (then MAD LAD) ran in xemu with earlier builds, which are not counted |
+| Collisions > Traffic contacts do not spin you out | PAL |  | NTSC-U |  |
+| Collisions > Opponents recover from spins | PAL |  | NTSC-U |  |
 | Collisions > Drive through chevron and X walls |  |  | all 2 |  |
 | Collisions > Remove the wrong-way wall |  | NTSC-U | PAL |  |
-| Visual damage > Panels break off in every mode |  | NTSC-U, PAL |  |  |
+| Visual damage > Panels break off in every mode |  | NTSC-U | PAL | Counted: runs of the published build (NTSC-U, December 4); runs of the earlier panel gate alone are not counted |
 | Force the race car (enable one) > Compact |  |  | all 2 |  |
 | Force the race car (enable one) > SUV |  |  | all 2 |  |
 | Force the race car (enable one) > Coupe |  |  | all 2 |  |
@@ -331,7 +331,7 @@ Builds: NTSC-U and PAL. Every run was in xemu. The PAL runs used an NTSC console
 | Weather (enable one) > Rain on every track |  | NTSC-U, PAL |  |  |
 | Traffic density (enable one) > None |  | NTSC-U, PAL |  |  |
 | Traffic density (enable one) > Sparse (up to 24 vehicles) |  | NTSC-U, PAL |  |  |
-| Traffic density (enable one) > Maximum (cap 254, spawning x4) |  | NTSC-U, PAL |  |  |
+| Traffic density (enable one) > Maximum (more traffic, cap 254) |  | NTSC-U, PAL |  |  |
 | Traffic vehicle types (enable one) > Cars only |  | PAL | NTSC-U |  |
 | Traffic vehicle types (enable one) > Taxis only |  | PAL | NTSC-U |  |
 | Traffic vehicle types (enable one) > Vans only |  | PAL | NTSC-U |  |
@@ -359,7 +359,7 @@ Builds: NTSC-U and PAL. Every run was in xemu. The PAL runs used an NTSC console
 | Traffic vehicle types (enable one) > Trucks with a tanker trailer only |  | PAL | NTSC-U |  |
 | Traffic vehicle types (enable one) > Trucks with a tarpaulin trailer only |  | PAL | NTSC-U |  |
 | Traffic vehicle types > Also in Crash mode |  | NTSC-U, PAL |  |  |
-| Traffic vehicle types > Keep every truck and trailer wheel |  | NTSC-U | PAL | Seen by a counter of dropped wheels, not on screen |
+| Traffic vehicle types > Keep every truck and trailer wheel | PAL | NTSC-U |  | Seen by a counter of dropped wheels, not on screen |
 | Truck trailers (enable one) > Every truck pulls a container |  | NTSC-U, PAL |  |  |
 | Truck trailers (enable one) > Some trucks run without a trailer |  |  | all 2 |  |
 | Truck trailers (enable one) > All trucks run without a trailer |  | PAL | NTSC-U |  |
@@ -406,7 +406,7 @@ Counted per toggle and build. Hand tests whose build was not noted are not count
 |---|---|---|---|---|
 | Burnout 2: Point of Impact (PS2) | 1159 | 24 | 326 | 809 |
 | Burnout 2: Point of Impact (GameCube) | 206 | 5 | 89 | 112 |
-| Burnout 2: Point of Impact (Xbox) | 208 | 0 | 112 | 96 |
+| Burnout 2: Point of Impact (Xbox) | 208 | 17 | 99 | 92 |
 | Burnout (PS2) | 23 | 0 | 23 | 0 |
 | Burnout (GameCube) | 8 | 0 | 8 | 0 |
 | Burnout (Xbox) | 8 | 0 | 8 | 0 |

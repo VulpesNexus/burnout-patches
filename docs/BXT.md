@@ -6,6 +6,8 @@ A Windows app for selecting and applying Xbox patches to **Burnout** and **Burno
 
 Download *BurnoutXemuToggles.exe* from the [2026.12.03 release](https://github.com/VulpesNexus/burnout-patches/releases/tag/bxt-2026.12.03) and run it on Windows 10 or 11. The ZIP contains the same executable and this guide. No Python or installer is needed. Set up xemu with your own BIOS, flash, and hard-disk image first.
 
+BxT carries the toggle list it was built with. The 2026.12.03 release predates the Xbox kit's update of December 12, 2026: it keeps the former titles *Plow through light traffic* and *Boost rewards: TAKEDOWN! and MAD LAD*, and has none of that update's changes (the new titles and CHECK, the score part of *Boost rewards*, the wrecked opponents pushed aside by *Traffic checking*, and the rest of *Panels break off in every mode*). The kit in *Xbox/Burnout 2/* has the current toggles.
+
 The executable extracts a verified, versioned runtime under *%LOCALAPPDATA%/BurnoutXemuToggles/runtime* on first launch. Settings remain under *%APPDATA%/Burnout xemu Toggles*. Close BxT before replacing the executable. Existing settings and recovery data are retained.
 
 ## Disc and patches

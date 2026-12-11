@@ -10,7 +10,7 @@ each save folder of Burnout 2 (title 41430019) with what the game's own load che
 profile (complete, or cut short). With --xemu-toml and the game's disc or executable it also checks each
 complete profile's signature, which binds a profile to one console: the keys come from the boot ROM, BIOS,
 and EEPROM that xemu's settings name, and from the disc's certificate, are only held in memory, and are
-never shown or written (see console_keys). A complete profile signed by another console is shown as
+never shown or written (see console_keys). A complete profile whose console signature does not match is shown as
 unusable; when the keys cannot be read, the verdict says why and the signature is left unchecked. *clear* copies the image to --out
 and, in the copy only, marks the chosen save folders deleted (all of them unless --folder names some), the
 same mark FATX itself uses. The original image is never written. Then point xemu's hard-disk path at the
@@ -71,8 +71,12 @@ class Signing:
     def __repr__(self):
         return 'Signing(<keys not shown>)'
 
+    def roaming_signature(self, signed):
+        """Xbox flag-0 signature: title key only, portable between consoles."""
+        return hmac.new(self._title, signed, hashlib.sha1).digest()
+
     def signature(self, signed):
-        inner = hmac.new(self._title, signed, hashlib.sha1).digest()
+        inner = self.roaming_signature(signed)
         return hmac.new(self._hd, inner, hashlib.sha1).digest()
 
     def verify(self, data):
@@ -329,7 +333,7 @@ class Fatx:
         return b''.join(self.d.read(self.coff(c), self.cs) for c in self.chain(e['first']))[:e['size']]
 
 
-FOREIGN = "unusable: signed by another console (its signature does not match the BIOS and EEPROM xemu is set up with)"
+FOREIGN = "unusable: console signature mismatch (signed on another console, or under a different BIOS or EEPROM than xemu is set up with, or the signature is damaged)"
 
 
 def judge(data, signing=None):
@@ -393,32 +397,48 @@ def _count(n, one, many):
     return '%d %s' % (n, one if n == 1 else many)
 
 
-def clear_in_place(image, folders=(), backup=None, copy=None, say=print):
-    """Mark save folders deleted in `image` itself, after a whole backup copy of it.
+def _file_hash(path):
+    h = hashlib.sha256()
+    with Path(path).open('rb') as stream:
+        for block in iter(lambda: stream.read(4 << 20), b''):
+            h.update(block)
+    return h.digest()
 
-    `folders` names the save folders to clear (all of Burnout 2's when empty). The image is copied to
-    `backup` (default_backup() when None) through `copy(src, dst)` (default shutil.copyfile; the desktop
-    app passes one that reports progress), and the copy must read back with the same save folders before
-    any byte of the image is written. Returns (names cleared, backup path). Raises SystemExit on a refusal,
-    with nothing written to the image."""
+
+def clear_in_place(image, folders=(), backup=None, copy=None, say=print, *,
+                   reader=None, game_name='Burnout 2'):
+    """Delete selected title folders after a byte-verified whole-image backup.
+
+    A title-specific reader returns the same raw rows as read_saves. With no reader,
+    the existing B2 API and CLI retain their scope. Any write/readback failure undoes
+    every attempted directory mark; a rollback failure names the retained backup.
+    """
     image = Path(image)
-    found = read_saves(image)
+    reader = reader or read_saves
+    found = reader(image)
     names = [e['name'] for _o, e, _f, _v in found]
+    if len(names) != len(set(names)):
+        raise SystemExit('duplicate save folder names; nothing written')
     missing = sorted(set(folders) - set(names))
     if missing:
         raise SystemExit('no such save folder: %s' % ', '.join(missing))
     chosen = [f for f in found if not folders or f[1]['name'] in folders]
     if not chosen:
-        raise SystemExit('no Burnout 2 save folder on this image; nothing written')
+        raise SystemExit('no %s save folder on this image; nothing written' % game_name)
     backup = Path(backup) if backup else default_backup(image)
     if backup.exists() or backup.resolve() == image.resolve():
         raise SystemExit('refused: %s exists; name a new file for the backup' % backup.name)
     part = backup.with_name(backup.name + '.part')
+    if part.exists():
+        raise SystemExit('refused: unfinished backup %s already exists' % part.name)
+    before_hash = _file_hash(image)
     try:
         (copy or shutil.copyfile)(str(image), str(part))
-        if part.stat().st_size != image.stat().st_size:
-            raise SystemExit('the backup copy is incomplete; nothing written')
-        if [e['name'] for _o, e, _f, _v in read_saves(part)] != names:
+        if part.stat().st_size != image.stat().st_size or _file_hash(part) != before_hash:
+            raise SystemExit('the backup copy is incomplete or differs; nothing written')
+        if _file_hash(image) != before_hash or reader(image) != found:
+            raise SystemExit('the image changed during backup; nothing written')
+        if reader(part) != found:
             raise SystemExit('the backup copy does not read back like the image; nothing written')
     except BaseException:
         try:
@@ -430,19 +450,34 @@ def clear_in_place(image, folders=(), backup=None, copy=None, say=print):
     say('backup kept: %s' % backup.name)
     disk = Qcow2(image, write=True)
     undo = []
+    chosen_names = {e['name'] for _o, e, _f, _v in chosen}
+    expected = [row for row in found if row[1]['name'] not in chosen_names]
     try:
-        for off, e, _files, _v in chosen:
-            undo.append((off, disk.read(off, 1)[0]))
-            disk.write_byte(off, 0xE5)
-        disk.flush()
-        left = [e['name'] for _o, e, _f, _v in read_saves(image)]
-        if set(left) & {e['name'] for _o, e, _f, _v in chosen}:
-            for off, old in undo:
-                disk.write_byte(off, old)
+        try:
+            for off, e, _files, _v in chosen:
+                old = disk.read(off, 1)[0]
+                if old != len(e['name']):
+                    raise RuntimeError('save directory changed before deletion')
+                undo.append((off, old))
+                disk.write_byte(off, 0xE5)
             disk.flush()
-            raise SystemExit('the image still showed a cleared folder; the marks were undone')
+            remaining = reader(image)
+            if remaining != expected:
+                raise SystemExit('the image did not read back with exactly the remaining folders')
+        except BaseException as error:
+            try:
+                for off, old in reversed(undo):
+                    disk.write_byte(off, old)
+                disk.flush()
+                if _file_hash(image) != before_hash:
+                    raise OSError('image differs after restoring directory marks')
+            except BaseException as rollback_error:
+                raise SystemExit('deletion failed and rollback could not be verified; restore the backup %s: %s'
+                                 % (backup, rollback_error)) from error
+            raise SystemExit('%s; the marks were undone' % error) from error
     finally:
         disk.f.close()
+    left = [e['name'] for _o, e, _f, _v in remaining]
     say('%s: %s removed, %s left' % (image.name, _count(len(chosen), 'save folder', 'save folders'),
                                      _count(len(left), 'save folder', 'save folders')))
     return [e['name'] for _o, e, _f, _v in chosen], backup

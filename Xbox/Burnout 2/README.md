@@ -2,9 +2,9 @@
 
 A patcher kit and toggle data for the retail NTSC-U and PAL discs, for use in xemu. Every toggle is off by default; you pick the ones you want.
 
-There are two ways to apply the same toggles:
+There are two ways to apply the toggles:
 
-- **The app, Burnout xemu Toggles (BxT)**, for Windows, with no command line. Download *BurnoutXemuToggles.exe* from the [2026.12.03 release](https://github.com/VulpesNexus/burnout-patches/releases/tag/bxt-2026.12.03) and run it. The ZIP contains the same executable and a guide. BxT supports retail NTSC-U and PAL discs of Burnout and Burnout 2: Point of Impact, with copied or direct outputs, recovery, presets, save management, and xemu launch support. See the [BxT guide](../../docs/BXT.md).
+- **The app, Burnout xemu Toggles (BxT)**, for Windows, with no command line. Download *BurnoutXemuToggles.exe* from the [2026.12.03 release](https://github.com/VulpesNexus/burnout-patches/releases/tag/bxt-2026.12.03) and run it. The ZIP contains the same executable and a guide. BxT supports retail NTSC-U and PAL discs of Burnout and Burnout 2: Point of Impact, with copied or direct outputs, recovery, presets, save management, and xemu launch support. See the [BxT guide](../../docs/BXT.md). BxT carries the toggle list it was built with. The 2026.12.03 release predates the Xbox kit's update of December 12, 2026: it keeps the former titles *Plow through light traffic* and *Boost rewards: TAKEDOWN! and MAD LAD*, and has none of that update's changes (the new titles and CHECK, the score part of *Boost rewards*, the wrecked opponents pushed aside by *Traffic checking*, and the rest of *Panels break off in every mode*). The kit in this folder has the current toggles.
 - **The kit** in this folder, with Python 3, described below.
 
 - `toggles.json`: the 104 toggles, each with its description and the bytes it changes.
