@@ -22,6 +22,10 @@ Use only the file whose CRC matches your game. The addresses are exact for that 
 2. In the game's *Properties > Patches*, tick the patches you want, before you boot the game. In a group marked *(enable one)*, tick at most one.
 3. Some patches put code where Dolphin's Gecko code handler lives; the header of the file says which. With those on, enable no Gecko codes for this game.
 
+## After an update
+
+PCSX2 and Dolphin remember which toggles you ticked by their titles, so a toggle renamed in an update comes back unticked: tick it again once. The update of December 12, 2026 renamed three Burnout 2 toggles in the PCSX2 and Dolphin files alike: *Plow through light traffic* is now *Collisions > Traffic checking: hit light traffic out of your way*, *Plow through light traffic also in Crash mode* is now *Traffic checking also in Crash mode*, and *Boost rewards: TAKEDOWN! and MAD LAD* is now *Boost rewards: TAKEDOWN! and CHECK*.
+
 ## Speedometer in km/h (Dolphin texture pack, Burnout 2)
 
 `GameCube/Burnout 2/textures/` holds km/h dial faces for the ten cars with an analog speedometer: one folder per disc, *GB4E51* (NTSC-U) and *GB4P51* (PAL), 16 images each. It is a separate download from the INIs and changes only the dial pictures.

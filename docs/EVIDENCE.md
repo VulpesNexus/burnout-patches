@@ -1,6 +1,6 @@
 # Test coverage
 
-Every toggle in the published files and where it has been seen working, as of December 4, 2026.
+Every toggle in the published files and where it has been seen working, as of December 12, 2026.
 
 An interactive table of the same, with every toggle on every build and console: [Patch coverage](https://claude.ai/artifact/TWCDYuCvuLsrQqribGiaNH). This page is the authoritative list.
 
@@ -45,11 +45,11 @@ Builds: NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 
 | Gameplay > Hardcore: a wreck is final |  | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo |  | PAL in French, German, Italian, and Spanish; the music pause, added on November 28, was run on NTSC-U |
 | Gameplay > The game's AI drives your car |  | Aug 5, July 29, July 27, PAL demo | the other 7 |  |
 | Collisions > Takedowns | Aug 31 NTSC-U, Aug 5, build not recorded | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 PAL, July 29, July 27, PAL demo |  | Reworked on November 28 on every build but July 29 and July 27 (wrecks by wall, traffic, or squeeze). On the prototypes and the demo it now shows TAKEDOWN! |
-| Collisions > Plow through light traffic | NTSC-U, Aug 31 NTSC-U, build not recorded | PAL, NTSC-J, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo | Korea, PAL reissue | Freeing the oldest wreck was added after the hand tests and run on NTSC-U. The release of loose panels, which stopped a jump of the player's car, was run on the prototypes; retail runs showed no jump either way, which cannot rule one out |
-| Collisions > Plow through light traffic also in Crash mode |  | NTSC-U, Korea, PAL, PAL reissue, Aug 31 NTSC-U, Aug 31 PAL | the other 4 |  |
+| Collisions > Traffic checking: hit light traffic out of your way | NTSC-U, Aug 31 NTSC-U, build not recorded | PAL, NTSC-J, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo | Korea, PAL reissue | Freeing the oldest wreck was added after the hand tests and run on NTSC-U. The release of loose panels, which stopped a jump of the player's car, was run on the prototypes; retail runs showed no jump either way, which cannot rule one out. Pushing wrecked opponents aside, and making each wreck under the player's own race slot, were added after the hand tests and run on NTSC-U |
+| Collisions > Traffic checking also in Crash mode |  | NTSC-U, Korea, PAL, PAL reissue, Aug 31 NTSC-U, Aug 31 PAL | the other 4 |  |
 | Collisions > Opponents take the full hit | build not recorded | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo |  | The outright wreck with Takedowns was added on November 28 and run on NTSC-U |
 | Collisions > Opponents do not swerve away from you |  |  | all 11 |  |
-| Collisions > Boost rewards: TAKEDOWN! and MAD LAD | build not recorded | NTSC-U, Korea, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo | PAL |  |
+| Collisions > Boost rewards: TAKEDOWN! and CHECK | build not recorded | NTSC-U, Korea, PAL, PAL reissue, NTSC-J, Aug 31 NTSC-U, Aug 31 PAL, Aug 5, July 29, July 27, PAL demo |  | The crash values, the checks in the near-miss chain, and CHECK (formerly MAD LAD) were added after the hand test and run on NTSC-U, PAL, Aug 5, July 29, July 27, and the PAL demo |
 | Collisions > Traffic contacts do not spin you out |  |  | all 11 | How it feels was not measured |
 | Collisions > Opponents recover from spins |  | NTSC-U, PAL | the other 9 | How it feels was not measured; the forced-spin test failed |
 | Collisions > Drive through chevron and X walls |  | NTSC-U | the other 10 |  |
@@ -179,16 +179,16 @@ Builds: NTSC-U (`GB4E51`) and PAL (`GB4P51`).
 | Gameplay > Hardcore: a wreck is final |  | NTSC-U, PAL |  | In English; the music pause, added on November 28, was run |
 | Gameplay > The game's AI drives your car |  | NTSC-U | PAL |  |
 | Collisions > Takedowns | NTSC-U | PAL |  | Changed on November 28: a hit alone no longer wrecks, and the steering loss, traffic, and squeeze were added (all run, on NTSC-U with opponents placed by the test) |
-| Collisions > Plow through light traffic |  | NTSC-U, PAL |  | Runs in the debugger's code room, a simpler version than the PS2 one; the release of loose panels was run, and no wreck vanished in 22 plows on NTSC-U and 23 on PAL |
-| Collisions > Plow through light traffic also in Crash mode |  | NTSC-U, PAL |  |  |
+| Collisions > Traffic checking: hit light traffic out of your way |  | NTSC-U, PAL |  | Runs in the debugger's code room, PS2's later version since November 30; the release of loose panels was run, and no wreck vanished in 22 plows on NTSC-U and 23 on PAL |
+| Collisions > Traffic checking also in Crash mode |  | NTSC-U, PAL |  |  |
 | Collisions > Opponents take the full hit |  | NTSC-U | PAL | With Takedowns, a strong hit wrecks outright (added November 28, run) |
 | Collisions > Opponents do not swerve away from you | NTSC-U |  | PAL |  |
-| Collisions > Boost rewards: TAKEDOWN! and MAD LAD |  | NTSC-U, PAL |  | The TAKEDOWN! half was changed after the hand test; MAD LAD was added later |
+| Collisions > Boost rewards: TAKEDOWN! and CHECK |  | NTSC-U, PAL |  | The TAKEDOWN! half was changed after the hand test; the award line (MAD LAD, now CHECK) and the score part were added later |
 | Collisions > Traffic contacts do not spin you out |  | NTSC-U | PAL |  |
 | Collisions > Opponents recover from spins |  |  | all 2 | Not shown: in 12 placements no stock opponent spun out without crashing |
 | Collisions > Drive through chevron and X walls |  |  | all 2 |  |
 | Collisions > Remove the wrong-way wall |  |  | all 2 |  |
-| Visual damage > Panels break off in every mode |  |  | all 2 |  |
+| Visual damage > Panels break off in every mode |  | NTSC-U, PAL |  |  |
 | Force the race car (enable one) > Compact |  |  | all 2 |  |
 | Force the race car (enable one) > SUV |  |  | all 2 |  |
 | Force the race car (enable one) > Coupe |  |  | all 2 |  |
@@ -255,7 +255,7 @@ Builds: NTSC-U (`GB4E51`) and PAL (`GB4P51`).
 
 ## Burnout 2: Point of Impact (Xbox)
 
-Builds: NTSC-U and PAL. Every run was in xemu. The PAL runs used an NTSC console identity and a disc copy with the region flags changed, because the PAL disc did not start in that setup unchanged; the cause is being checked.
+Builds: NTSC-U and PAL. Every run was in xemu. The PAL runs used an NTSC console identity and a disc copy with the region flags changed, because the PAL disc did not start in that setup unchanged; the cause, found on December 1, is the game's disc authentication check, which xemu does not answer; region plays no part (*Fixes > Skip the disc check (for xemu)*).
 
 | Toggle | Played by hand | Seen in scripted runs only | Not run | Notes |
 |---|---|---|---|---|
@@ -404,8 +404,8 @@ Counted per toggle and build. Hand tests whose build was not noted are not count
 
 | Game | Toggle-build pairs | Played by hand | Scripted runs only | Not run |
 |---|---|---|---|---|
-| Burnout 2: Point of Impact (PS2) | 1159 | 24 | 325 | 810 |
-| Burnout 2: Point of Impact (GameCube) | 206 | 5 | 87 | 114 |
+| Burnout 2: Point of Impact (PS2) | 1159 | 24 | 326 | 809 |
+| Burnout 2: Point of Impact (GameCube) | 206 | 5 | 89 | 112 |
 | Burnout 2: Point of Impact (Xbox) | 208 | 0 | 112 | 96 |
 | Burnout (PS2) | 23 | 0 | 23 | 0 |
 | Burnout (GameCube) | 8 | 0 | 8 | 0 |
