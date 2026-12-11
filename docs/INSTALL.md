@@ -51,7 +51,7 @@ The dial then reads km/h in every race, whichever toggles are on; remove the fol
 
 `Xbox/Burnout 2/` holds a patcher kit and the toggle data; `Xbox/Burnout 1/` holds the toggle data for Burnout, used with the same kit. See the README in each folder.
 
-For Burnout and Burnout 2: Point of Impact, download *BurnoutXemuToggles.exe* from the [2026.12.03 release](https://github.com/VulpesNexus/burnout-patches/releases/tag/bxt-2026.12.03), then run it. The ZIP contains the same single executable and a guide. BxT supports copied and direct outputs, presets, save-image selection, and external patches. See the [BxT guide](BXT.md). BxT carries the toggle list it was built with. The 2026.12.03 release predates the Xbox kit's update of December 12, 2026: it keeps the former titles *Plow through light traffic* and *Boost rewards: TAKEDOWN! and MAD LAD*, and has none of that update's changes (the new titles and CHECK, the score part of *Boost rewards*, the wrecked opponents pushed aside by *Traffic checking*, and the rest of *Panels break off in every mode*). The kit in *Xbox/Burnout 2/* has the current toggles.
+For Burnout and Burnout 2: Point of Impact, download *BurnoutXemuToggles.exe* from the [2026.12.12 release](https://github.com/VulpesNexus/burnout-patches/releases/tag/bxt-2026.12.12), then run it. The ZIP contains the same single executable and a guide. BxT supports copied and direct outputs, presets, save-image selection, and external patches. See the [BxT guide](BXT.md).
 
 With the kit, in short:
 
